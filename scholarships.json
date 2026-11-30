@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T19:51:06.318783+00:00",
-  "count": 25,
+  "generated_at": "2026-11-30T21:01:01.746234+00:00",
+  "count": 29,
   "scholarships": [
     {
       "name": "Jackie Robinson Foundation Scholarship",
@@ -12,12 +12,11 @@
         "Undergraduate"
       ],
       "tags": [
-        "Open to all",
-        "Need-based",
-        "Merit"
+        "Merit",
+        "Need-based"
       ],
       "apply_url": "https://www.jackierobinson.org/apply/",
-      "eligibility": "Must be a U.S. citizen and graduating high school senior with financial need, academic excellence, leadership potential, community service, and plans to attend an accredited 4-year college.",
+      "eligibility": "Must be a graduating high school senior and U.S. citizen with demonstrated financial need, academic excellence, leadership potential, community service, and plans to attend an accredited 4-year college.",
       "confidence": 0.9,
       "looks_legit": true,
       "source_url": "https://www.jackierobinson.org/apply/",
@@ -50,7 +49,7 @@
         "Merit"
       ],
       "apply_url": "https://www.bryancameroneducationfoundation.org/scholarship",
-      "eligibility": "Must be a U.S. citizen in the high school Class of 2028 with a minimum 3.7 unweighted GPA, demonstrated leadership and community service, and planned full-time enrollment at an accredited four-year U.S. college.",
+      "eligibility": "High school Class of 2028 U.S. citizens with a minimum 3.7 unweighted GPA who show leadership, community service, and extracurricular excellence and plan to enroll full time at an accredited four-year U.S. college.",
       "confidence": 0.9,
       "looks_legit": true,
       "source_url": "https://www.bryancameroneducationfoundation.org/scholarship",
@@ -74,11 +73,11 @@
       "verified_on": "2026-10-26"
     },
     {
-      "name": "Honeywell Technologies Scholarship",
-      "sponsor": "NSBE / Honeywell",
-      "amount": 5000,
+      "name": "Deloitte Foundation Scholarship",
+      "sponsor": "Deloitte Foundation via NSBE",
+      "amount": 17500,
       "deadline": null,
-      "awards": 15,
+      "awards": 36,
       "levels": [
         "Undergraduate"
       ],
@@ -86,43 +85,8 @@
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member, sophomore to senior in an engineering, computer science, IT, or related major, minimum 3.0 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "high_school": false,
-      "school_area": {},
-      "local": true,
-      "summary_en": "NSBE members who are sophomores, juniors or seniors in a listed engineering, computer science or IT major can apply for $5,000. You need a 3.0 GPA and U.S. citizenship or permanent residency. Check NSBE for the deadline.",
-      "summary_es": "Estudiantes miembros de NSBE que cursen el segundo, tercer o cuarto año en ingeniería, computación o tecnología pueden pedir $5,000. Necesitas un promedio de 3.0 y ser ciudadano o residente permanente. Revisa el sitio de NSBE para ver la fecha límite.",
-      "gpa_min": 3.0,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
-    },
-    {
-      "name": "Honeywell Aerospace Scholarship",
-      "sponsor": "NSBE / Honeywell",
-      "amount": 5000,
-      "deadline": null,
-      "awards": 13,
-      "levels": [
-        "Undergraduate",
-        "Graduate"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member in an aerospace, engineering, computer science, or related major, minimum 3.0 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.85,
+      "eligibility": "NSBE member, first- to third-year undergraduate in an listed STEM major, minimum 3.0 GPA, U.S. citizen or permanent resident; renewable for up to 4 semesters.",
+      "confidence": 0.9,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -137,20 +101,109 @@
       "local": true
     },
     {
-      "name": "NSBE CSP/CGP/Fellows Scholarship",
+      "name": "NSBE Jr. Golden Torch Scholarship",
       "sponsor": "NSBE",
-      "amount": 1500,
+      "amount": 1000,
       "deadline": null,
       "awards": null,
       "levels": [
-        "Undergraduate",
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "NSBE member high school senior with minimum 3.5 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "summary_en": "High school seniors who are paid NSBE members with a 3.5 GPA or higher can apply for this $1000 award. Check the NSBE site for the deadline and how to apply.",
+      "summary_es": "Estudiantes del último año de preparatoria que sean miembros de NSBE con pago al día y tengan promedio de 3.5 o más pueden solicitar este premio de $1000. Revisa el sitio de NSBE para saber la fecha límite y cómo aplicar.",
+      "gpa_min": 3.5,
+      "residency": "Nationwide",
+      "ai_members_only": "NSBE (National Society of Black Engineers)",
+      "verified_on": "2026-10-26"
+    },
+    {
+      "name": "Intel Scholarship",
+      "sponsor": "Intel via NSBE",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 19,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "NSBE member in a listed STEM major, first- to third-year undergraduate, minimum 3.0 GPA.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true
+    },
+    {
+      "name": "Honeywell Technologies Scholarship",
+      "sponsor": "Honeywell via NSBE",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 15,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "NSBE member in a listed technology or engineering major, second- to fourth-year undergraduate, minimum 3.0 GPA, U.S. citizen or permanent resident.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true
+    },
+    {
+      "name": "Grad Student Conference Travel Grant",
+      "sponsor": "NSBE",
+      "amount": 500,
+      "deadline": null,
+      "awards": null,
+      "levels": [
         "Graduate"
       ],
       "tags": [
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member in any NSBE-eligible major, minimum 2.5 GPA; award range $1,000-$1,500.",
+      "eligibility": "NSBE member graduate student planning to attend the NSBE Annual Convention GSC mini conference, minimum 2.5 GPA.",
       "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -164,8 +217,8 @@
       "high_school": false,
       "school_area": {},
       "local": true,
-      "summary_en": "NSBE members from freshman year through graduate school with a 2.5 GPA or higher can apply for $1,000 to $1,500. You must be a paid NSBE member. Check the NSBE site for the deadline.",
-      "summary_es": "Estudiantes miembros de NSBE, desde el primer año hasta el posgrado, con promedio de 2.5 o más, pueden solicitar entre $1,000 y $1,500. Debes ser miembro activo de NSBE. Revisa el sitio de NSBE para ver la fecha límite.",
+      "summary_en": "Graduate students who are paid NSBE members with at least a 2.5 GPA can apply for $500 to help them attend the NSBE Annual Convention graduate student mini conference. Check NSBE for dates.",
+      "summary_es": "Estudiantes de posgrado que son miembros de NSBE con membresía pagada y un promedio mínimo de 2.5 pueden pedir $500 para asistir a la miniconferencia de posgrado de la Convención Anual de NSBE. Revisen las fechas con NSBE.",
       "gpa_min": 2.5,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
@@ -184,7 +237,7 @@
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE graduate student in any NSBE-eligible major, minimum 2.5 GPA.",
+      "eligibility": "NSBE member graduate student in any NSBE-related major, minimum 2.5 GPA.",
       "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -206,6 +259,34 @@
       "verified_on": "2026-10-26"
     },
     {
+      "name": "Chevron Scholarship",
+      "sponsor": "Chevron via NSBE",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 18,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "NSBE member high school senior or first- to third-year undergraduate in a listed STEM major in Regions 3, 5, or 6, minimum 3.0 GPA, U.S. citizen or permanent resident.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true
+    },
+    {
       "name": "NSBE Jr. Graduating Senior Scholarship",
       "sponsor": "NSBE",
       "amount": 500,
@@ -218,7 +299,7 @@
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member who is a high school senior with minimum 3.0 GPA.",
+      "eligibility": "NSBE member high school senior with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
       "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -243,54 +324,21 @@
       "verified_on": "2026-10-26"
     },
     {
-      "name": "NSBE Jr. Golden Torch Scholarship",
+      "name": "NSBE CSP/CGP/Fellows Scholarship",
       "sponsor": "NSBE",
-      "amount": 1000,
+      "amount": 1500,
       "deadline": null,
       "awards": null,
       "levels": [
-        "Undergraduate"
+        "Undergraduate",
+        "Graduate"
       ],
       "tags": [
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member who is a high school senior with minimum 3.5 GPA.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "high_school": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "school_area": {},
-      "local": true,
-      "summary_en": "High school seniors who are paid NSBE members with a 3.5 GPA or higher can apply for this $1000 award. Check the NSBE site for the deadline and how to apply.",
-      "summary_es": "Estudiantes del último año de preparatoria que sean miembros de NSBE con pago al día y tengan promedio de 3.5 o más pueden solicitar este premio de $1000. Revisa el sitio de NSBE para saber la fecha límite y cómo aplicar.",
-      "gpa_min": 3.5,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
-    },
-    {
-      "name": "Deloitte Foundation Scholarship",
-      "sponsor": "Deloitte Foundation / NSBE",
-      "amount": 17500,
-      "deadline": null,
-      "awards": 36,
-      "levels": [
-        "Undergraduate"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member in mechanical engineering, computer science, software management, or technology, minimum 3.0 GPA; renewable up to 4 semesters ($4,375 per semester).",
-      "confidence": 0.85,
+      "eligibility": "NSBE member undergraduate or graduate student in CSP, CGP, or Fellows programs, minimum 2.5 GPA; award is $1,000 to $1,500.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -303,47 +351,9 @@
       "high_school": false,
       "school_area": {},
       "local": true,
-      "summary_en": "NSBE members who are freshmen, sophomores or juniors studying engineering, computer science or technology with a 3.0 GPA can apply. You must be a U.S. citizen or permanent resident. Check NSBE for the deadline.",
-      "summary_es": "Pueden aplicar miembros de NSBE que cursen el primer, segundo o tercer año de ingeniería, computación o tecnología con promedio de 3.0. Debes ser ciudadano o residente permanente de EE. UU. Revisa el plazo en NSBE.",
-      "requirements": [
-        "transcript"
-      ],
-      "gpa_min": 3.0,
-      "residency": "Nationwide",
-      "ai_members_only": "National Society of Black Engineers (NSBE)",
-      "verified_on": "2026-10-26"
-    },
-    {
-      "name": "NSBE Fulfilling the Legacy Scholarship",
-      "sponsor": "NSBE",
-      "amount": 500,
-      "deadline": null,
-      "awards": null,
-      "levels": [
-        "Undergraduate",
-        "Graduate"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member at any level from high school senior through graduate student, minimum 3.0 GPA.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "high_school": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "school_area": {},
-      "local": true,
-      "summary_en": "NSBE members from high school seniors to graduate students with a 3.0 GPA can apply for this $500 award. You must be a paid NSBE member. Check NSBE for the deadline before applying.",
-      "summary_es": "Estudiantes miembros de NSBE, desde el último año de preparatoria hasta posgrado, con promedio de 3.0, pueden pedir este premio de $500. Debes ser miembro con la cuota pagada. Revisa la fecha límite en NSBE antes de aplicar.",
-      "gpa_min": 3.0,
+      "summary_en": "NSBE members from freshman year through graduate school with a 2.5 GPA or higher can apply for $1,000 to $1,500. You must be a paid NSBE member. Check the NSBE site for the deadline.",
+      "summary_es": "Estudiantes miembros de NSBE, desde el primer año hasta el posgrado, con promedio de 2.5 o más, pueden solicitar entre $1,000 y $1,500. Debes ser miembro activo de NSBE. Revisa el sitio de NSBE para ver la fecha límite.",
+      "gpa_min": 2.5,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
       "verified_on": "2026-10-26"
@@ -362,7 +372,7 @@
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member, junior or above or graduate student, minimum 3.0 GPA, studying abroad in a STEM program.",
+      "eligibility": "NSBE member junior, senior, or graduate student studying abroad in a STEM program, minimum 3.0 GPA.",
       "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -384,20 +394,20 @@
       "verified_on": "2026-10-26"
     },
     {
-      "name": "Grad Student Conference Travel Grant",
-      "sponsor": "NSBE",
-      "amount": 500,
+      "name": "Cummins Inc. Scholarship",
+      "sponsor": "Cummins Inc. via NSBE",
+      "amount": 10000,
       "deadline": null,
-      "awards": null,
+      "awards": 6,
       "levels": [
-        "Graduate"
+        "Undergraduate"
       ],
       "tags": [
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE graduate student planning to attend the NSBE Annual Convention GSC mini conference, minimum 2.5 GPA.",
-      "confidence": 0.8,
+      "eligibility": "NSBE member sophomore or junior in a listed engineering or computer science major at a participating school in Regions 2 or 4, minimum 3.0 GPA.",
+      "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -409,17 +419,11 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true,
-      "summary_en": "Graduate students who are paid NSBE members with at least a 2.5 GPA can apply for $500 to help them attend the NSBE Annual Convention graduate student mini conference. Check NSBE for dates.",
-      "summary_es": "Estudiantes de posgrado que son miembros de NSBE con membresía pagada y un promedio mínimo de 2.5 pueden pedir $500 para asistir a la miniconferencia de posgrado de la Convención Anual de NSBE. Revisen las fechas con NSBE.",
-      "gpa_min": 2.5,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "local": true
     },
     {
       "name": "Cargill Scholarship",
-      "sponsor": "Cargill / NSBE",
+      "sponsor": "Cargill via NSBE",
       "amount": 5000,
       "deadline": null,
       "awards": 15,
@@ -430,8 +434,8 @@
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member in an listed engineering or computer science major in Region 4 or 5, minimum 2.7 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.8,
+      "eligibility": "NSBE member undergraduate in a listed engineering or computer science major in Regions 4 or 5, minimum 2.7 GPA, U.S. citizen or permanent resident.",
+      "confidence": 0.9,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -443,32 +447,53 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true,
-      "summary_en": "NSBE members in Region 4 or 5 studying engineering or computer science can apply for $5,000. You need a 2.7 GPA and must be a U.S. citizen or permanent resident. Check the NSBE site for the deadline.",
-      "summary_es": "Estudiantes miembros de NSBE en la Región 4 o 5 que estudian ingeniería o computación pueden pedir $5,000. Necesitas un promedio de 2.7 y ser ciudadano o residente permanente de EE. UU. Revisa el sitio de NSBE para ver la fecha límite.",
-      "requirements": [
-        "transcript"
-      ],
-      "gpa_min": 2.7,
-      "residency": "Nationwide (NSBE Region 4 or 5)",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "local": true
     },
     {
-      "name": "Leroy Callendar NSBE Jr. Scholarship",
+      "name": "Honeywell Aerospace Scholarship",
+      "sponsor": "Honeywell via NSBE",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 13,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "NSBE member in a listed aerospace, engineering, or technology major, undergraduate or graduate student, minimum 3.0 GPA, U.S. citizen or permanent resident.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true
+    },
+    {
+      "name": "NSBE Fulfilling the Legacy Scholarship",
       "sponsor": "NSBE",
       "amount": 500,
       "deadline": null,
       "awards": null,
       "levels": [
-        "Undergraduate"
+        "Undergraduate",
+        "Graduate"
       ],
       "tags": [
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member who is a high school senior with minimum 3.0 GPA.",
-      "confidence": 0.8,
+      "eligibility": "NSBE member high school senior, undergraduate, or graduate student with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
+      "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -481,82 +506,8 @@
       ],
       "school_area": {},
       "local": true,
-      "summary_en": "High school seniors who are paid NSBE members with a 3.0 GPA or higher can apply for this $500 scholarship. Any NSBE major counts. Check the NSBE site for the deadline and how to apply.",
-      "summary_es": "Estudiantes de último año de preparatoria que sean miembros pagados de NSBE y tengan promedio de 3.0 o más pueden pedir esta beca de $500. Sirve cualquier carrera de NSBE. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
-      "gpa_min": 3.0,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
-    },
-    {
-      "name": "Chevron Scholarship",
-      "sponsor": "Chevron / NSBE",
-      "amount": 5000,
-      "deadline": null,
-      "awards": 18,
-      "levels": [
-        "Undergraduate"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member in an listed engineering, computer science, or IT major in Region 3, 5, or 6, minimum 3.0 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.8,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "high_school": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "school_area": {},
-      "local": true,
-      "summary_en": "NSBE members in Regions 3, 5 or 6 can apply. You must be a high school senior or a freshman, sophomore or junior studying engineering or computer science, with a 3.0 GPA. Check the NSBE site for the deadline.",
-      "summary_es": "Es para miembros de NSBE en las regiones 3, 5 o 6. Debes ser estudiante de último año de secundaria, o de primero a tercer año de universidad, en ingeniería o computación, con promedio de 3.0. Revisa el sitio de NSBE para la fecha límite.",
-      "requirements": [
-        "transcript"
-      ],
-      "gpa_min": 3.0,
-      "residency": "Regions 3, 5 and 6 (U.S. citizen or permanent resident)",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
-    },
-    {
-      "name": "Intel Scholarship",
-      "sponsor": "Intel / NSBE",
-      "amount": 5000,
-      "deadline": null,
-      "awards": 19,
-      "levels": [
-        "Undergraduate"
-      ],
-      "tags": [
-        "STEM"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member freshman to junior in a listed STEM major, minimum 3.0 GPA.",
-      "confidence": 0.8,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "high_school": false,
-      "school_area": {},
-      "local": true,
-      "summary_en": "NSBE members in their first, second or third year of college, studying engineering or another listed STEM major with a 3.0 GPA or higher, can apply for $5,000. Check the NSBE site for the deadline.",
-      "summary_es": "Estudiantes miembros de NSBE en su primer, segundo o tercer año de universidad, en ingeniería u otra carrera STEM de la lista y con promedio de 3.0 o más, pueden pedir $5,000. Revisa el sitio de NSBE para ver la fecha límite.",
-      "requirements": [
-        "transcript"
-      ],
+      "summary_en": "NSBE members from high school seniors to graduate students with a 3.0 GPA can apply for this $500 award. You must be a paid NSBE member. Check NSBE for the deadline before applying.",
+      "summary_es": "Estudiantes miembros de NSBE, desde el último año de preparatoria hasta posgrado, con promedio de 3.0, pueden pedir este premio de $500. Debes ser miembro con la cuota pagada. Revisa la fecha límite en NSBE antes de aplicar.",
       "gpa_min": 3.0,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
@@ -575,7 +526,7 @@
         "STEM"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "Paid NSBE member who is a high school senior or undergraduate in any NSBE-eligible major, minimum 2.0 GPA.",
+      "eligibility": "NSBE member high school senior or undergraduate with minimum 2.0 GPA who has shown academic improvement.",
       "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -597,18 +548,54 @@
       "verified_on": "2026-10-26"
     },
     {
-      "name": "Hispanic Heritage Foundation Youth Awards",
-      "sponsor": "Hispanic Heritage Foundation",
+      "name": "Leroy Callendar NSBE Jr. Scholarship",
+      "sponsor": "NSBE",
+      "amount": 500,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "NSBE member high school senior with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "summary_en": "High school seniors who are paid NSBE members with a 3.0 GPA or higher can apply for this $500 scholarship. Any NSBE major counts. Check the NSBE site for the deadline and how to apply.",
+      "summary_es": "Estudiantes de último año de preparatoria que sean miembros pagados de NSBE y tengan promedio de 3.0 o más pueden pedir esta beca de $500. Sirve cualquier carrera de NSBE. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
+      "gpa_min": 3.0,
+      "residency": "Nationwide",
+      "ai_members_only": "NSBE (National Society of Black Engineers)",
+      "verified_on": "2026-10-26"
+    },
+    {
+      "name": "Haz La U Grants",
+      "sponsor": "Colgate-Palmolive (through the Hispanic Heritage Foundation)",
       "amount": null,
       "deadline": null,
       "awards": null,
       "levels": [
         "Undergraduate"
       ],
-      "tags": [],
+      "tags": [
+        "Open to all"
+      ],
       "apply_url": "https://hispanicheritage.org/programs/leadership/youth-awards/",
-      "eligibility": "High school students recognized for achievements in the classroom, community, and categories such as STEM, entrepreneurship, media, and public service.",
-      "confidence": 0.7,
+      "eligibility": "Grants for deserving high school students, sponsored by Colgate-Palmolive since 2009.",
+      "confidence": 0.5,
       "looks_legit": true,
       "source_url": "https://hispanicheritage.org/programs/leadership/youth-awards/",
       "source_type": "Website",
@@ -622,7 +609,7 @@
     },
     {
       "name": "Chicana Latina Foundation Scholarship",
-      "sponsor": "Chicana Latina Foundation",
+      "sponsor": "Chicana Latina Foundation (CLF)",
       "amount": 2000,
       "deadline": null,
       "awards": 45,
@@ -635,7 +622,7 @@
         "Latino/Hispanic"
       ],
       "apply_url": "https://www.chicanalatina.org/scholarships",
-      "eligibility": "Full-time Latina college students selected for leadership, commitment to giving back to Latine communities, and academic achievement; the 2026 cycle is closed and the 2027 cohort opens January 1, 2027.",
+      "eligibility": "Full-time Latina college students who show leadership, a commitment to giving back to their Latine community, clear goals, and academic achievement.",
       "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.chicanalatina.org/scholarships",
@@ -650,7 +637,7 @@
     },
     {
       "name": "Cobell Scholarship",
-      "sponsor": "Cobell Scholarship",
+      "sponsor": "Cobell Scholarship (Elouise Cobell namesake fund)",
       "amount": null,
       "deadline": null,
       "awards": null,
@@ -662,7 +649,7 @@
         "Native American"
       ],
       "apply_url": "https://cobellscholar.org/",
-      "eligibility": "Intended for Native scholars across all fields; specific criteria are checked through the OASIS eligibility form.",
+      "eligibility": "Intended for Native scholars; eligibility is matched through the OASIS profile and eligibility form.",
       "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://cobellscholar.org/",
@@ -735,8 +722,34 @@
       "local": true
     },
     {
+      "name": "DAR Scholarship Committee National Scholarships",
+      "sponsor": "National Society Daughters of the American Revolution (DAR)",
+      "amount": null,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://dar.academicworks.com/",
+      "eligibility": "Must be a U.S. citizen attending or planning to attend an accredited U.S. college or university, in fields such as history, STEM, nursing, or education, based on academic excellence, field commitment, and/or financial need.",
+      "confidence": 0.6,
+      "looks_legit": true,
+      "source_url": "https://www.dar.org/national-society/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true
+    },
+    {
       "name": "Scholarships for Military Children Program",
-      "sponsor": "Fisher House Foundation (administered for the Defense Commissary Agency commissaries)",
+      "sponsor": "Fisher House Foundation (funded by contributions; commissaries operated by the Defense Commissary Agency)",
       "amount": 2000,
       "deadline": null,
       "awards": null,
@@ -747,16 +760,16 @@
         "Veterans/Military"
       ],
       "apply_url": "http://www.militaryscholar.org/",
-      "eligibility": "Children of military families, with at least one scholarship goal per commissary worldwide; see the program FAQ for full criteria.",
-      "confidence": 0.8,
+      "eligibility": "Children of military families tied to a commissary, with a goal of at least one $2,000 scholarship per commissary location.",
+      "confidence": 0.85,
       "looks_legit": true,
       "source_url": "https://www.fisherhouse.org/programs/scholarships/",
       "source_type": "Website",
       "trusted": true,
-      "high_school": true,
       "schools": [],
       "area": [],
       "who": [],
+      "high_school": false,
       "school_area": {},
       "local": true
     },
@@ -774,7 +787,7 @@
       ],
       "apply_url": "https://www.fisherhouse.org/programs/scholarships/",
       "eligibility": "Children of service members who died or became disabled while serving, attending college.",
-      "confidence": 0.6,
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.fisherhouse.org/programs/scholarships/",
       "source_type": "Website",
@@ -792,15 +805,13 @@
       "amount": null,
       "deadline": null,
       "awards": null,
-      "levels": [
-        "Undergraduate"
-      ],
+      "levels": [],
       "tags": [
         "Veterans/Military"
       ],
       "apply_url": "https://www.militaryfamily.org/programs/spouses-scholarships/",
-      "eligibility": "Spouses of military members; see the sponsor page for full criteria.",
-      "confidence": 0.7,
+      "eligibility": "Military spouses seeking education funding.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.fisherhouse.org/programs/scholarships/",
       "source_type": "Website",
@@ -809,6 +820,60 @@
       "area": [],
       "who": [],
       "high_school": false,
+      "school_area": {},
+      "local": true
+    },
+    {
+      "name": "Folds of Honor Higher Education Scholarship",
+      "sponsor": "Folds of Honor Foundation",
+      "amount": null,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Veterans/Military",
+        "Need-based"
+      ],
+      "apply_url": "https://fohscholarships.communityforce.com",
+      "eligibility": "Families of military members who have sacrificed for the country; awards are based on unmet tuition, fees, housing, meal plan, and textbook costs, with a 2.0 minimum term GPA required.",
+      "confidence": 0.7,
+      "looks_legit": true,
+      "source_url": "https://foldsofhonor.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true
+    },
+    {
+      "name": "Folds of Honor Children's Fund Scholarship",
+      "sponsor": "Folds of Honor Foundation",
+      "amount": 5000,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Veterans/Military",
+        "Need-based"
+      ],
+      "apply_url": "https://fohscholarships.communityforce.com",
+      "eligibility": "Families of military members who have sacrificed for the country; funds K-12 private school tuition or tutoring services, with amounts based on unmet need (private school up to $5,000 per year).",
+      "confidence": 0.7,
+      "looks_legit": true,
+      "source_url": "https://foldsofhonor.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [],
       "school_area": {},
       "local": true
     }
