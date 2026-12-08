@@ -33,7 +33,12 @@
       "requirements": [
         "financial-need"
       ],
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "citizenship": "us_citizen"
     },
     {
       "name": "Cameron Impact Scholarship",
@@ -70,7 +75,12 @@
       ],
       "gpa_min": 3.7,
       "residency": "Nationwide",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": false,
+      "grades": [
+        "9-11"
+      ],
+      "citizenship": "us_citizen"
     },
     {
       "name": "Deloitte Foundation Scholarship",
@@ -82,7 +92,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member, first- to third-year undergraduate in an listed STEM major, minimum 3.0 GPA, U.S. citizen or permanent resident; renewable for up to 4 semesters.",
@@ -98,7 +109,13 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ],
+      "gpa_min": 3.0,
+      "citizenship": "citizen_or_resident"
     },
     {
       "name": "NSBE Jr. Golden Torch Scholarship",
@@ -110,7 +127,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member high school senior with minimum 3.5 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
@@ -132,7 +150,12 @@
       "gpa_min": 3.5,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "12"
+      ],
+      "citizenship": "open"
     },
     {
       "name": "Intel Scholarship",
@@ -144,7 +167,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member in a listed STEM major, first- to third-year undergraduate, minimum 3.0 GPA.",
@@ -160,7 +184,12 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ],
+      "gpa_min": 3.0
     },
     {
       "name": "Honeywell Technologies Scholarship",
@@ -172,7 +201,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member in a listed technology or engineering major, second- to fourth-year undergraduate, minimum 3.0 GPA, U.S. citizen or permanent resident.",
@@ -188,7 +218,13 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ],
+      "gpa_min": 3.0,
+      "citizenship": "citizen_or_resident"
     },
     {
       "name": "Grad Student Conference Travel Grant",
@@ -200,7 +236,8 @@
         "Graduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member graduate student planning to attend the NSBE Annual Convention GSC mini conference, minimum 2.5 GPA.",
@@ -222,7 +259,11 @@
       "gpa_min": 2.5,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "grad"
+      ]
     },
     {
       "name": "Graduate Student Scholarship",
@@ -234,7 +275,8 @@
         "Graduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member graduate student in any NSBE-related major, minimum 2.5 GPA.",
@@ -256,7 +298,11 @@
       "gpa_min": 2.5,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "grad"
+      ]
     },
     {
       "name": "Chevron Scholarship",
@@ -268,7 +314,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member high school senior or first- to third-year undergraduate in a listed STEM major in Regions 3, 5, or 6, minimum 3.0 GPA, U.S. citizen or permanent resident.",
@@ -284,7 +331,14 @@
         "Members only"
       ],
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "gpa_min": 3.0,
+      "citizenship": "citizen_or_resident"
     },
     {
       "name": "NSBE Jr. Graduating Senior Scholarship",
@@ -296,7 +350,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member high school senior with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
@@ -321,7 +376,12 @@
       "gpa_min": 3.0,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "12"
+      ],
+      "citizenship": "open"
     },
     {
       "name": "NSBE CSP/CGP/Fellows Scholarship",
@@ -334,7 +394,8 @@
         "Graduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member undergraduate or graduate student in CSP, CGP, or Fellows programs, minimum 2.5 GPA; award is $1,000 to $1,500.",
@@ -356,7 +417,12 @@
       "gpa_min": 2.5,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "college",
+        "grad"
+      ]
     },
     {
       "name": "NSBE Study Abroad Scholarship",
@@ -369,7 +435,8 @@
         "Graduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member junior, senior, or graduate student studying abroad in a STEM program, minimum 3.0 GPA.",
@@ -391,7 +458,12 @@
       "gpa_min": 3.0,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "college",
+        "grad"
+      ]
     },
     {
       "name": "Cummins Inc. Scholarship",
@@ -403,7 +475,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member sophomore or junior in a listed engineering or computer science major at a participating school in Regions 2 or 4, minimum 3.0 GPA.",
@@ -419,7 +492,12 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ],
+      "gpa_min": 3.0
     },
     {
       "name": "Cargill Scholarship",
@@ -431,7 +509,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member undergraduate in a listed engineering or computer science major in Regions 4 or 5, minimum 2.7 GPA, U.S. citizen or permanent resident.",
@@ -447,7 +526,13 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ],
+      "gpa_min": 2.7,
+      "citizenship": "citizen_or_resident"
     },
     {
       "name": "Honeywell Aerospace Scholarship",
@@ -460,7 +545,8 @@
         "Graduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member in a listed aerospace, engineering, or technology major, undergraduate or graduate student, minimum 3.0 GPA, U.S. citizen or permanent resident.",
@@ -476,7 +562,14 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college",
+        "grad"
+      ],
+      "gpa_min": 3.0,
+      "citizenship": "citizen_or_resident"
     },
     {
       "name": "NSBE Fulfilling the Legacy Scholarship",
@@ -489,7 +582,8 @@
         "Graduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member high school senior, undergraduate, or graduate student with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
@@ -511,7 +605,14 @@
       "gpa_min": 3.0,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "12",
+        "college",
+        "grad"
+      ],
+      "citizenship": "open"
     },
     {
       "name": "NSBE Academic Improvement Scholarship",
@@ -523,7 +624,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member high school senior or undergraduate with minimum 2.0 GPA who has shown academic improvement.",
@@ -545,7 +647,12 @@
       "gpa_min": 2.0,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "12",
+        "college"
+      ]
     },
     {
       "name": "Leroy Callendar NSBE Jr. Scholarship",
@@ -557,7 +664,8 @@
         "Undergraduate"
       ],
       "tags": [
-        "STEM"
+        "STEM",
+        "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
       "eligibility": "NSBE member high school senior with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
@@ -579,7 +687,12 @@
       "gpa_min": 3.0,
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26"
+      "verified_on": "2026-10-26",
+      "race_limited": true,
+      "grades": [
+        "12"
+      ],
+      "citizenship": "open"
     },
     {
       "name": "Haz La U Grants",
@@ -605,7 +718,12 @@
       "area": [],
       "who": [],
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "9-11",
+        "12"
+      ]
     },
     {
       "name": "Chicana Latina Foundation Scholarship",
@@ -633,7 +751,11 @@
       "who": [],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ]
     },
     {
       "name": "Cobell Scholarship",
@@ -660,7 +782,12 @@
       "who": [],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college",
+        "grad"
+      ]
     },
     {
       "name": "Coca-Cola Community College Academic Team",
@@ -690,7 +817,11 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ]
     },
     {
       "name": "Coca-Cola Leaders of Promise",
@@ -719,7 +850,11 @@
       ],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ]
     },
     {
       "name": "DAR Scholarship Committee National Scholarships",
@@ -745,7 +880,13 @@
       "who": [],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "citizenship": "us_citizen"
     },
     {
       "name": "Scholarships for Military Children Program",
@@ -771,7 +912,11 @@
       "who": [],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ]
     },
     {
       "name": "Heroes' Legacy Scholarships",
@@ -797,7 +942,11 @@
       "who": [],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ]
     },
     {
       "name": "Joanne Holbrook Patton Military Spouse Scholarship Program",
@@ -821,7 +970,9 @@
       "who": [],
       "high_school": false,
       "school_area": {},
-      "local": true
+      "local": true,
+      "race_limited": false,
+      "grades": []
     }
   ]
 }

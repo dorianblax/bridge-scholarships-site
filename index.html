@@ -76,8 +76,14 @@
   .search input{width:100%;font-size:15px;padding:14px 16px 14px 46px;border:1px solid var(--line-strong);border-radius:0;background:var(--paper);-webkit-appearance:none}
   .search input:focus{outline:2px solid var(--orange);outline-offset:-1px}
   .search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--mute)}
-  .f-row{display:grid;grid-template-columns:auto auto 1fr 1fr;gap:20px 28px;align-items:end;margin-bottom:18px}
-  .f-row2{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:20px 28px;align-items:end;margin-bottom:18px}
+  .f-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;align-items:start;margin-bottom:18px}
+  .f-row2{display:grid;grid-template-columns:minmax(0,170px) minmax(0,340px) 1fr;gap:20px 28px;align-items:start;margin-bottom:18px}
+  .checks{display:flex;flex-direction:column;padding-top:16px}
+  .checks .check{padding:5px 0}
+  .hint{font-size:11.5px;line-height:1.4;color:var(--mute)}
+  .input{width:100%;font-size:14px;font-weight:500;padding:10px 12px;border:1px solid var(--line-strong);border-radius:0;background:var(--paper);-webkit-appearance:none}
+  .input:focus{outline:2px solid var(--orange);outline-offset:-1px}
+  .input[aria-invalid="true"]{border-color:var(--orange-ink)}
   .f-group{display:flex;flex-direction:column;gap:8px;min-width:0}
   .seg{display:flex;border:1px solid var(--charcoal);width:max-content;max-width:100%}
   .seg button{border:0;background:transparent;cursor:pointer;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:10px 14px;white-space:nowrap;color:var(--charcoal)}
@@ -133,10 +139,31 @@
   .btn-outline:hover{background:var(--charcoal);color:#fff}
   .c-note{font-size:11.5px;color:var(--mute);text-align:center;margin-top:9px}
 
+  /* ---------- Grouped cards: one box per organization with several awards ---------- */
+  .card.group{border-color:var(--navy);box-shadow:inset 4px 0 0 var(--navy)}
+  .g-count{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-ink);margin-top:6px}
+  .g-names{font-size:13.5px;line-height:1.55;margin-top:12px}
+  .g-names b{font-weight:600;color:var(--ink)}
+  .card.group.open{grid-column:1/-1}
+  .g-panel{margin-top:4px;border-top:2px solid var(--navy)}
+  .g-list{list-style:none}
+  .g-row{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:10px 24px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+  .g-name{font-size:15px;font-weight:700;line-height:1.3;color:var(--ink);text-decoration:none}
+  .g-name:hover{text-decoration:underline}
+  .g-sp{font-size:12.5px;color:var(--mute);margin-top:2px}
+  .g-meta{font-size:12.5px;font-weight:600;color:var(--text);margin-top:6px}
+  .g-sum{font-size:13px;line-height:1.5;margin-top:6px;color:var(--text)}
+  .g-row .tags{margin:8px 0 0}
+  .g-row .btn{padding:11px 14px}
+  .g-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:16px}
+  .g-site{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-ink)}
+  .g-toggle{width:100%;cursor:pointer}
+  .card.group.open .g-toggle{width:auto;padding:11px 18px}
+
   .empty{grid-column:1/-1;text-align:center;padding:64px 20px;border:1px solid var(--line)}
   .empty h3{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:.06em;color:var(--navy);margin-bottom:6px}
   .empty .btn{display:inline-block;margin-top:18px}
-  .more-btn{display:flex;justify-content:center;margin-top:28px}
+  .sentinel{height:1px}
   .status{font-size:13px;color:var(--mute);text-align:center;padding:40px 0}
 
   /* ---------- Footer ---------- */
@@ -152,6 +179,8 @@
   @media (max-width:1020px){
     .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .f-row{grid-template-columns:1fr 1fr}
+    .f-row2{grid-template-columns:minmax(0,170px) 1fr}
+    .f-row2 .checks{grid-column:1/-1;padding-top:0}
   }
   @media (max-width:680px){
     .wrap{padding:0 16px}
@@ -163,6 +192,9 @@
     .stat b{font-size:28px}
     .grid{grid-template-columns:1fr}
     .f-row,.f-row2{grid-template-columns:1fr}
+    .checks{padding-top:0}
+    .g-row{grid-template-columns:1fr}
+    .card.group.open .g-toggle{width:100%}
     .seg{width:100%}
     .seg button{flex:1;padding:10px 6px;font-size:11px;letter-spacing:.04em}
     .filters{padding:16px 16px 4px}
@@ -221,12 +253,26 @@
 
       <div class="f-row">
         <div class="f-group">
-          <span class="label" id="lvlLbl" data-i18n="level">Level</span>
-          <div class="seg" role="group" aria-labelledby="lvlLbl" data-filter="level">
-            <button type="button" data-v="all" aria-pressed="true" data-i18n="lvlAll">All</button>
-            <button type="button" data-v="Undergraduate" aria-pressed="false" data-i18n="lvlUG">Undergraduate</button>
-            <button type="button" data-v="Graduate" aria-pressed="false" data-i18n="lvlGR">Graduate</button>
-          </div>
+          <label class="label" for="grade" data-i18n="grade">Grade</label>
+          <select class="select" id="grade">
+            <option value="all" data-i18n="grAll">All grades</option>
+            <option value="9-11" data-i18n="gr911">9th to 11th grade</option>
+            <option value="12" data-i18n="gr12">12th grade (senior)</option>
+            <option value="college" data-i18n="grCollege">In college</option>
+            <option value="grad" data-i18n="grGrad">Grad school</option>
+          </select>
+        </div>
+        <div class="f-group">
+          <label class="label" for="bg" data-i18n="bg">Student's background</label>
+          <select class="select" id="bg" aria-describedby="bgHint">
+            <option value="all" data-i18n="bgAll">Any background</option>
+            <option value="Black" data-i18n="bgBlack">Black or African American</option>
+            <option value="Latino/Hispanic" data-i18n="bgLatino">Hispanic or Latino</option>
+            <option value="Asian/Pacific Islander" data-i18n="bgAsian">Asian or Pacific Islander</option>
+            <option value="Native American" data-i18n="bgNative">Native American</option>
+            <option value="White" data-i18n="bgWhite">White or Caucasian</option>
+          </select>
+          <span class="hint" id="bgHint" data-i18n="bgHint">Shows awards for this background plus awards open to all</span>
         </div>
         <div class="f-group">
           <label class="label" for="amount" data-i18n="minAward">Minimum award</label>
@@ -248,13 +294,21 @@
 
       <div class="f-row2">
         <div class="f-group">
+          <label class="label" for="gpa" data-i18n="gpa">Student's GPA</label>
+          <input class="input" type="text" id="gpa" inputmode="decimal" autocomplete="off" maxlength="4" data-i18n-ph="gpaPh" placeholder="e.g. 3.2" aria-describedby="gpaHint">
+          <span class="hint" id="gpaHint" data-i18n="gpaHint">Hides awards that need a higher GPA</span>
+        </div>
+        <div class="f-group">
           <label class="label" for="school" data-i18n="school">School or college</label>
           <select class="select" id="school">
             <option value="all" data-i18n="schoolAll">All schools and colleges</option>
             <option value="any" data-i18n="schoolAny">Open to any school</option>
           </select>
         </div>
-        <label class="check"><input type="checkbox" id="hideLimited"> <span data-i18n="hideLimited">Hide awards that need a club membership or family tie</span></label>
+        <div class="checks">
+          <label class="check"><input type="checkbox" id="hideLimited"> <span data-i18n="hideLimited">Hide awards that need a club membership or family tie</span></label>
+          <label class="check"><input type="checkbox" id="hideCitizen"> <span data-i18n="hideCitizen">Hide awards that require U.S. citizenship or a green card</span></label>
+        </div>
       </div>
 
       <div class="focus-wrap" id="focusWrap">
@@ -272,7 +326,7 @@
     </div>
 
     <div class="grid" id="grid"><p class="status" id="status" data-i18n="loading">Loading scholarships</p></div>
-    <div class="more-btn" id="moreWrap" hidden><button type="button" class="btn btn-outline" id="more" data-i18n="showMore">Show more</button></div>
+    <div class="sentinel" id="sentinel" aria-hidden="true"></div>
   </div>
 </main>
 
@@ -304,11 +358,16 @@ const T = {
     statTotal:"Scholarships", statUpdated:"Last updated",
     allTitle:"All Scholarships",
     searchLabel:"Search scholarships", searchPh:"Search by name, sponsor or keyword",
-    level:"Level", lvlAll:"All", lvlUG:"Undergraduate", lvlGR:"Graduate",
+    grade:"Grade", grAll:"All grades", gr911:"9th to 11th grade", gr12:"12th grade (senior)", grCollege:"In college", grGrad:"Grad school",
+    bg:"Student's background", bgAll:"Any background", bgBlack:"Black or African American", bgLatino:"Hispanic or Latino",
+    bgAsian:"Asian or Pacific Islander", bgNative:"Native American", bgWhite:"White or Caucasian",
+    bgHint:"Shows awards for this background plus awards open to all",
+    gpa:"Student's GPA", gpaPh:"e.g. 3.2", gpaHint:"Hides awards that need a higher GPA",
+    hideCitizen:"Hide awards that require U.S. citizenship or a green card",
     minAward:"Minimum award", amtAny:"Any amount", sortBy:"Sort by", sortDeadline:"Soonest deadline", sortAmount:"Highest award",
     school:"School or college", schoolAll:"All schools and colleges", schoolAny:"Open to any school",
     hideLimited:"Hide awards that need a club membership or family tie",
-    focus:"Who it's for", reset:"Reset filters", loading:"Loading scholarships", showMore:"Show more",
+    focus:"Who it's for", reset:"Reset filters", loading:"Loading scholarships",
     footNote:"Always confirm amounts, deadlines and eligibility on the official scholarship site before you apply. Bridge Lacrosse gathers these listings to help families find them. The sponsor's own page is the source of truth.",
     moreSites:"Looking for more?",
     count:n=>`<b>${n}</b> ${n===1?"scholarship":"scholarships"}`,
@@ -320,6 +379,13 @@ const T = {
     levels:{"Undergraduate":"Undergraduate","Graduate":"Graduate"},
     onlyFor:s=>`Only for ${s} students`, or:"or",
     limits:{"Members only":"Members only","Family connection":"Family tie required"},
+    citizen:{us_citizen:"U.S. citizens only",citizen_or_resident:"U.S. citizen or green card"},
+    openTo:"Open to", minGpa:"Min. GPA",
+    grades:{"9-11":"Grades 9-11","12":"Grade 12","9-12":"Grades 9-12","college":"College","grad":"Grad school"},
+    hsUnder:"Grades 9-11", hsSenior:"Seniors",
+    gCount:n=>`${n} scholarships`, gIncludes:"Includes", gMore:n=>`${n} more`, and:"and",
+    gOpen:n=>`See all ${n} scholarships`, gClose:"Hide the list", gSite:h=>`Full list on ${h}`,
+    gSoonest:"Soonest deadline", gNote:"Pick one from the list to apply",
     apply:"Apply", confirm:"Confirm details on the official site",
     emptyT:"Nothing matches yet", emptyP:"Try removing a filter or widening your search.",
     error:"We could not load scholarships right now. Please try again shortly.",
@@ -331,11 +397,16 @@ const T = {
     statTotal:"Becas", statUpdated:"Actualizado",
     allTitle:"Todas las Becas",
     searchLabel:"Buscar becas", searchPh:"Busca por nombre, patrocinador o palabra clave",
-    level:"Nivel", lvlAll:"Todos", lvlUG:"Licenciatura", lvlGR:"Posgrado",
+    grade:"Grado", grAll:"Todos los grados", gr911:"Grados 9 a 11", gr12:"Grado 12 (último año)", grCollege:"En la universidad", grGrad:"Posgrado",
+    bg:"Origen del estudiante", bgAll:"Cualquier origen", bgBlack:"Afroamericano o negro", bgLatino:"Hispano o latino",
+    bgAsian:"Asiático o isleño del Pacífico", bgNative:"Nativo americano", bgWhite:"Blanco o caucásico",
+    bgHint:"Muestra becas para este origen y becas abiertas a todos",
+    gpa:"Promedio (GPA)", gpaPh:"ej. 3.2", gpaHint:"Oculta becas que piden un promedio más alto",
+    hideCitizen:"Ocultar becas que piden ciudadanía o residencia permanente de EE. UU.",
     minAward:"Monto mínimo", amtAny:"Cualquier monto", sortBy:"Ordenar por", sortDeadline:"Fecha más próxima", sortAmount:"Monto más alto",
     school:"Escuela o universidad", schoolAll:"Todas las escuelas", schoolAny:"Abierta a cualquier escuela",
     hideLimited:"Ocultar becas que piden ser miembro de un club o tener un vínculo familiar",
-    focus:"Para quién es", reset:"Borrar filtros", loading:"Cargando becas", showMore:"Ver más",
+    focus:"Para quién es", reset:"Borrar filtros", loading:"Cargando becas",
     footNote:"Antes de aplicar, confirma siempre el monto, la fecha límite y los requisitos en el sitio oficial de la beca. Bridge Lacrosse reúne estas becas para ayudar a las familias a encontrarlas. La página del patrocinador es la fuente oficial.",
     moreSites:"¿Buscas más?",
     count:n=>`<b>${n}</b> ${n===1?"beca":"becas"}`,
@@ -347,6 +418,13 @@ const T = {
     levels:{"Undergraduate":"Licenciatura","Graduate":"Posgrado"},
     onlyFor:s=>`Solo para estudiantes de ${s}`, or:"o",
     limits:{"Members only":"Solo para miembros","Family connection":"Requiere vínculo familiar"},
+    citizen:{us_citizen:"Solo ciudadanos de EE. UU.",citizen_or_resident:"Ciudadanía o residencia de EE. UU."},
+    openTo:"Para", minGpa:"Promedio mínimo",
+    grades:{"9-11":"Grados 9 a 11","12":"Grado 12","9-12":"Grados 9 a 12","college":"Universidad","grad":"Posgrado"},
+    hsUnder:"Grados 9 a 11", hsSenior:"Último año",
+    gCount:n=>`${n} becas`, gIncludes:"Incluye", gMore:n=>`${n} más`, and:"y",
+    gOpen:n=>`Ver las ${n} becas`, gClose:"Ocultar la lista", gSite:h=>`Lista completa en ${h}`,
+    gSoonest:"Fecha más próxima", gNote:"Elige una de la lista para aplicar",
     apply:"Aplicar", confirm:"Confirma los detalles en el sitio oficial",
     emptyT:"Aún no hay resultados", emptyP:"Quita un filtro o amplía tu búsqueda.",
     error:"No pudimos cargar las becas en este momento. Inténtalo de nuevo en un rato.",
@@ -354,7 +432,10 @@ const T = {
   }
 };
 
-const FOCUS = ["Open to all","Need-based","First-gen","DACA/Undocumented","Merit","Lacrosse","Athletes","Community college","STEM","Trades/CTE","Veterans/Military","Women","Disability","Black","Latino/Hispanic","Asian/Pacific Islander","Native American","Students of color","LGBTQ+","HBCU"];
+const FOCUS = ["Open to all","Need-based","First-gen","DACA/Undocumented","Merit","Lacrosse","Athletes","Community college","STEM","Trades/CTE","Veterans/Military","Women","Disability","LGBTQ+","HBCU"];
+/* Race and ethnicity groups (sources.FOCUS_TAGS). The background menu filters on these, not the chips. */
+const RACE = ["Black","Latino/Hispanic","Asian/Pacific Islander","Native American","Students of color"];
+const CANON = Object.fromEntries([...FOCUS, ...RACE, "Dallas/Texas"].map(x => [x.toLowerCase(), x]));   // "First-Gen" -> "First-gen"
 const TAG_ES = {"Open to all":"Abierta a todos","Need-based":"Necesidad económica","First-gen":"Primera generación","Merit":"Mérito","Dallas/Texas":"Texas","Lacrosse":"Lacrosse","STEM":"STEM","Trades/CTE":"Oficios técnicos","Veterans/Military":"Veteranos y militares","Women":"Mujeres","Disability":"Discapacidad","Black":"Afroamericanos","Latino/Hispanic":"Latinos","Asian/Pacific Islander":"Asiáticos e isleños del Pacífico","Native American":"Nativos americanos","Students of color":"Estudiantes de color","LGBTQ+":"LGBTQ+","HBCU":"HBCU","Leadership":"Liderazgo","DACA/Undocumented":"DACA / indocumentados","Community college":"Colegio comunitario","Athletes":"Atletas"};
 const TAG_EN = {"Dallas/Texas":"Texas"};
 const LIMITS = ["Members only","Family connection"];   // from audience.py: needs a membership or family tie
@@ -363,7 +444,7 @@ const PAGE = 24;
 /* ---------------- State ---------------- */
 let DATA = [];
 let lang = pickLang();
-const state = {level:"all", q:"", amount:0, sort:"deadline", school:"all", hideLimited:false, focus:new Set(), shown:PAGE};
+const state = {grade:"all", bg:"all", gpa:null, q:"", amount:0, sort:"deadline", school:"all", hideLimited:false, hideCitizen:false, focus:new Set(), open:new Set(), shown:PAGE};
 const TODAY = new Date(); TODAY.setHours(0,0,0,0);
 const $ = id => document.getElementById(id);
 
@@ -390,18 +471,37 @@ function fmtDate(d, withYear){
 function money(a){ return "$" + Number(a).toLocaleString("en-US"); }
 function tagLabel(tg){ return lang === "es" ? (TAG_ES[tg] || tg) : (TAG_EN[tg] || tg); }
 function orList(a){ const o = " " + t("or") + " "; return a.length < 3 ? a.join(o) : a.slice(0,-1).join(", ") + o + a[a.length-1]; }
+function andList(a){ const o = " " + t("and") + " "; return a.length < 3 ? a.join(o) : a.slice(0,-1).join(", ") + o + a[a.length-1]; }
 
 /* Limits from audience.py: schools the award is tied to, and membership or family-tie needs */
 function limitsOf(s){
   const out = (s.schools || []).length ? [t("onlyFor")(orList(s.schools))] : [];
-  return out.concat((s.who || []).filter(w => LIMITS.includes(w)).map(w => t("limits")[w]));
+  const cit = t("citizen")[s.citizenship];                  // from audience.eligibility()
+  return out.concat((s.who || []).filter(w => LIMITS.includes(w)).map(w => t("limits")[w]), cit ? [cit] : []);
 }
 /* Source tags plus audience.py's groups. A limited award is not "Open to all". */
 function tagsOf(s){
   if (s._tags) return s._tags;
-  const all = [...new Set([...(s.tags || []), ...(s.who || [])])].filter(x => !LIMITS.includes(x));
+  const all = [...new Set([...(s.tags || []), ...(s.who || [])].map(x => CANON[String(x).toLowerCase()] || x))].filter(x => !LIMITS.includes(x));
   const limited = (s.schools || []).length || (s.who || []).some(w => LIMITS.includes(w));
   return (s._tags = limited ? all.filter(x => x !== "Open to all") : all);
+}
+
+/* Eligibility fields from audience.eligibility(). Older data files lack them:
+   then a record is shown for every choice, so nothing is hidden by mistake. */
+function gradesOf(s){ return Array.isArray(s.grades) ? s.grades : []; }
+function gpaOf(s){ const g = Number(s.gpa_min); return s.gpa_min != null && g >= 1 && g <= 5 ? g : null; }
+function fmtGpa(g){ const r = Math.round(g * 100) / 100; return Number.isInteger(r) ? r.toFixed(1) : String(r); }
+function raceLimited(s){ return typeof s.race_limited === "boolean" ? s.race_limited : tagsOf(s).some(x => RACE.includes(x)); }
+function gradeLabel(gs){
+  const g = gs.includes("9-11") && gs.includes("12") ? ["9-12", ...gs.filter(x => x !== "9-11" && x !== "12")] : gs;
+  return g.map(x => t("grades")[x] || x).join(", ");
+}
+function hsTag(s){
+  const g = gradesOf(s), u = g.includes("9-11"), sr = g.includes("12");
+  if (u && !sr) return t("hsUnder");
+  if (sr && !u && s.high_school) return t("hsSenior");
+  return s.high_school ? t("hs") : "";
 }
 
 /* Where a scholarship is open. Dallas only for now: audience.py keeps awards
@@ -425,7 +525,15 @@ function regionOf(s){
 
 /* ---------------- Filtering ---------------- */
 function matches(s){
-  if (state.level !== "all" && !(s.levels || []).includes(state.level)) return false;
+  const gs = gradesOf(s);
+  if (state.grade !== "all" && gs.length && !gs.includes(state.grade)) return false;
+  if (state.bg !== "all" && raceLimited(s)){
+    const rt = tagsOf(s).filter(x => RACE.includes(x));
+    const ok = rt.includes(state.bg) || (state.bg !== "White" && rt.includes("Students of color"));
+    if (!ok) return false;
+  }
+  if (state.gpa != null && gpaOf(s) != null && gpaOf(s) > state.gpa + 1e-9) return false;
+  if (state.hideCitizen && ["us_citizen","citizen_or_resident"].includes(s.citizenship)) return false;
   if (state.amount && !(s.amount >= state.amount)) return false;
   const schools = s.schools || [];
   if (state.school === "any" && schools.length) return false;                 // hide awards tied to one school
@@ -471,10 +579,11 @@ function card(s){
   const url = esc(safeUrl(s.apply_url || s.source_url));
   const reg = regionOf(s);
   const where = s.residency && lang === "en" ? s.residency : t("region")[reg];
-  const lvls = (s.levels || []).map(l => t("levels")[l] || l).join(", ");
+  const lvls = gradesOf(s).length ? gradeLabel(gradesOf(s)) : (s.levels || []).map(l => t("levels")[l] || l).join(", ");
+  const gpa = gpaOf(s);
   const tags = tagsOf(s).filter(x => x !== "Dallas/Texas").map(x => `<span class="tag${x === "Lacrosse" ? " lax" : ""}">${esc(tagLabel(x))}</span>`).join("");
   const local = reg === "dallas" ? `<span class="tag local">${esc(t("region")[reg])}</span>` : "";
-  const hs = s.high_school ? `<span class="tag hs">${esc(t("hs"))}</span>` : "";
+  const hsT = hsTag(s), hs = hsT ? `<span class="tag hs">${esc(hsT)}</span>` : "";
   const limits = limitsOf(s).map(x => `<span class="tag limit">${esc(x)}</span>`).join("");
   const pdf = s.source_type === "PDF" ? `<span class="tag">${esc(t("pdf"))}</span>` : "";
   const sum = summaryHtml(s);
@@ -486,7 +595,8 @@ function card(s){
     <ul class="c-facts">
       <li><span>${esc(t("deadline"))}</span><b>${s.deadline ? esc(fmtDate(s.deadline, true)) : esc(t("rolling"))}</b></li>
       <li><span>${esc(t("where"))}</span><b>${esc(where)}</b></li>
-      ${lvls ? `<li><span>${esc(t("level_"))}</span><b>${esc(lvls)}</b></li>` : ""}
+      ${lvls ? `<li><span>${esc(t("openTo"))}</span><b>${esc(lvls)}</b></li>` : ""}
+      ${gpa != null ? `<li><span>${esc(t("minGpa"))}</span><b>${fmtGpa(gpa)}</b></li>` : ""}
       <li><span>${esc(t("winners"))}</span><b>${s.awards ? esc(t("nWinners")(s.awards)) : esc(t("multiple"))}</b></li>
     </ul>
     ${(hs || local || tags || limits || pdf) ? `<div class="tags">${hs}${local}${tags}${limits}${pdf}</div>` : ""}
@@ -497,17 +607,114 @@ function card(s){
   </article>`;
 }
 
+/* ---------------- Grouping ----------------
+   Awards from one organization share a box: "Intel via NSBE" and "NSBE" are both NSBE. */
+function orgOf(s){
+  if (s._org) return s._org;
+  let name = String(s.sponsor || "").trim();
+  const via = name.match(/\b(?:via|through)\s+(?:the\s+)?(.+)$/i);
+  if (via) name = via[1];
+  name = name.replace(/\s*\(.*$/, "").replace(/[),.;:\s]+$/, "").trim();
+  const key = name.toLowerCase().replace(/^the\s+/, "").replace(/[^a-z0-9]+/g, " ").trim();
+  return (s._org = {key: key || "_" + (s.name || ""), name: name || s.sponsor || s.name});
+}
+/* Sorted list -> display units, each a single award or a group. A group sits where its first award would. */
+function unitsOf(list){
+  const units = [], byKey = {};
+  list.forEach(s => {
+    const o = orgOf(s);
+    if (byKey[o.key]) byKey[o.key].items.push(s);
+    else units.push(byKey[o.key] = {key:o.key, name:o.name, items:[s]});
+  });
+  return units;
+}
+function hostOf(u){ try { return new URL(u).hostname.replace(/^www\./, ""); } catch(e){ return ""; } }
+
+function rowHtml(s, org){
+  const url = esc(safeUrl(s.apply_url || s.source_url));
+  const gs = gradesOf(s), gpa = gpaOf(s);
+  const meta = [
+    s.amount != null ? `${t("upTo")} ${money(s.amount)}` : t("varies"),
+    s.deadline ? `${t("due")} ${fmtDate(s.deadline, true)}` : t("rolling"),
+    gs.length ? gradeLabel(gs) : "",
+    gpa != null ? `${t("minGpa")} ${fmtGpa(gpa)}` : ""
+  ].filter(Boolean).map(esc).join(" · ");
+  const sp = s.sponsor && s.sponsor.trim() !== org ? `<div class="g-sp">${esc(s.sponsor)}</div>` : "";
+  const sum = summaryHtml(s);
+  const limits = limitsOf(s).map(x => `<span class="tag limit">${esc(x)}</span>`).join("");
+  return `<li class="g-row">
+    <div>
+      <a class="g-name" href="${url}" target="_blank" rel="noopener">${esc(s.name)}</a>${sp}
+      <div class="g-meta">${meta}</div>
+      ${sum ? `<p class="g-sum">${sum}</p>` : ""}
+      ${limits ? `<div class="tags">${limits}</div>` : ""}
+    </div>
+    <a class="btn" href="${url}" target="_blank" rel="noopener">${esc(t("apply"))}<span class="sr"> ${esc(s.name)}</span></a>
+  </li>`;
+}
+
+function groupCard(u){
+  const items = u.items, n = items.length, open = state.open.has(u.key);
+  const id = "g-" + u.key.replace(/[^a-z0-9]+/g, "-");
+  const amts = items.map(s => s.amount).filter(a => a != null);
+  const amt = amts.length ? `<div class="amt"><small>${esc(t("upTo"))}</small>${money(Math.max(...amts))}</div>` : `<div class="amt na">${esc(t("varies"))}</div>`;
+  const dated = items.filter(s => parseDate(s.deadline)).sort((a,b) => parseDate(a.deadline) - parseDate(b.deadline));
+  const first = dated[0];
+  const gs = [...new Set(items.flatMap(gradesOf))].sort((a,b) => ["9-11","12","college","grad"].indexOf(a) - ["9-11","12","college","grad"].indexOf(b));
+  const gpas = items.map(gpaOf).filter(g => g != null);
+  const shared = (f) => { const sets = items.map(f); return sets[0].filter(x => sets.every(a => a.includes(x))); };
+  const tags = shared(s => tagsOf(s).filter(x => x !== "Dallas/Texas")).map(x => `<span class="tag${x === "Lacrosse" ? " lax" : ""}">${esc(tagLabel(x))}</span>`).join("");
+  const limits = shared(limitsOf).map(x => `<span class="tag limit">${esc(x)}</span>`).join("");
+  const hsT = hsTag({grades: gs, high_school: items.some(s => s.high_school)}), hs = hsT ? `<span class="tag hs">${esc(hsT)}</span>` : "";
+  const names = items.slice(0, 3).map(s => `<b>${esc(s.name)}</b>`);
+  if (n > 3) names.push(esc(t("gMore")(n - 3)));
+  const srcs = [...new Set(items.map(s => s.source_url).filter(Boolean))];
+  const site = srcs.length === 1 && hostOf(srcs[0]) ? `<a class="g-site" href="${esc(safeUrl(srcs[0]))}" target="_blank" rel="noopener">${esc(t("gSite")(hostOf(srcs[0])))}</a>` : "<span></span>";
+  const toggle = `<button type="button" class="btn ${open ? "btn-outline " : ""}g-toggle" data-group="${esc(u.key)}" aria-expanded="${open}" aria-controls="${esc(id)}">${esc(open ? t("gClose") : t("gOpen")(n))}</button>`;
+  return `<article class="card group${open ? " open" : ""}">
+    <div class="c-top">${amt}${first ? dueHtml(first) : `<span class="due open">${esc(t("rolling"))}</span>`}</div>
+    <h3 class="c-name">${esc(u.name)}</h3>
+    <div class="g-count">${esc(t("gCount")(n))}</div>
+    <p class="g-names">${esc(t("gIncludes"))}: ${andList(names)}</p>
+    <ul class="c-facts">
+      <li><span>${esc(t("gSoonest"))}</span><b>${first ? esc(fmtDate(first.deadline, true)) : esc(t("rolling"))}</b></li>
+      ${gs.length ? `<li><span>${esc(t("openTo"))}</span><b>${esc(gradeLabel(gs))}</b></li>` : ""}
+      ${gpas.length ? `<li><span>${esc(t("minGpa"))}</span><b>${fmtGpa(Math.min(...gpas))}+</b></li>` : ""}
+    </ul>
+    ${(hs || tags || limits) ? `<div class="tags">${hs}${tags}${limits}</div>` : ""}
+    ${open ? `<div class="g-panel" id="${esc(id)}"><ul class="g-list">${items.map(s => rowHtml(s, u.name)).join("")}</ul>
+      <div class="g-foot">${site}${toggle}</div></div>`
+      : `<div class="c-actions">${toggle}<div class="c-note">${esc(t("gNote"))}</div></div>`}
+  </article>`;
+}
+
 function render(){
   const list = sorted(DATA.filter(matches));
   $("count").innerHTML = t("count")(list.length);
   const grid = $("grid");
   if (!list.length){
     grid.innerHTML = `<div class="empty"><h3>${esc(t("emptyT"))}</h3><p>${esc(t("emptyP"))}</p><button type="button" class="btn btn-outline" data-reset>${esc(t("reset"))}</button></div>`;
-    $("moreWrap").hidden = true;
+    TOTAL = 0;
     return;
   }
-  grid.innerHTML = list.slice(0, state.shown).map(card).join("");
-  $("moreWrap").hidden = list.length <= state.shown;
+  const units = unitsOf(list);
+  grid.innerHTML = units.slice(0, state.shown).map(u => u.items.length > 1 ? groupCard(u) : card(u.items[0])).join("");
+  TOTAL = units.length;
+  watchEnd();
+}
+
+/* Endless scroll: the next PAGE of boxes loads when the end of the list comes into view,
+   until every match is shown. Re-observing after each render re-checks the sentinel, so a
+   short page keeps filling. Without IntersectionObserver everything shows at once. */
+let TOTAL = 0;
+const io = window.IntersectionObserver ? new IntersectionObserver(es => {
+  if (es.some(e => e.isIntersecting) && state.shown < TOTAL){ state.shown += PAGE; render(); }
+}, {rootMargin: "0px 0px 800px 0px"}) : null;
+function watchEnd(){
+  const el = $("sentinel");
+  if (!io){ if (state.shown < TOTAL){ state.shown = TOTAL; render(); } return; }
+  io.unobserve(el);
+  if (state.shown < TOTAL) io.observe(el);
 }
 
 function renderChips(){
@@ -545,12 +752,6 @@ document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click"
   try { localStorage.setItem("bridge-lang", lang); } catch(e){}
   rerenderAll();
 }));
-document.querySelectorAll(".seg[data-filter]").forEach(seg => seg.addEventListener("click", e => {
-  const b = e.target.closest("button"); if (!b) return;
-  seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-  state[seg.dataset.filter] = b.dataset.v; state.shown = PAGE;
-  render();
-}));
 $("chips").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
   const f = b.dataset.f;
@@ -564,16 +765,38 @@ $("amount").addEventListener("change", e => { state.amount = +e.target.value; st
 $("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
 $("school").addEventListener("change", e => { state.school = e.target.value; state.shown = PAGE; render(); });
 $("hideLimited").addEventListener("change", e => { state.hideLimited = e.target.checked; state.shown = PAGE; render(); });
-$("more").addEventListener("click", () => { state.shown += PAGE; render(); });
+$("hideCitizen").addEventListener("change", e => { state.hideCitizen = e.target.checked; state.shown = PAGE; render(); });
+$("grade").addEventListener("change", e => { state.grade = e.target.value; state.shown = PAGE; render(); });
+$("bg").addEventListener("change", e => { state.bg = e.target.value; state.shown = PAGE; render(); });
+/* GPA: 0 to 5, with a dot or a comma ("3,2"). Anything else turns the filter off. */
+let gTimer;
+$("gpa").addEventListener("input", e => {
+  clearTimeout(gTimer);
+  gTimer = setTimeout(() => {
+    const v = e.target.value.trim().replace(",", ".");
+    const ok = /^\d(\.\d{0,2})?$/.test(v) && +v <= 5;
+    state.gpa = ok && +v > 0 ? +v : null;
+    e.target.setAttribute("aria-invalid", String(v !== "" && !ok));
+    state.shown = PAGE; render();
+  }, 150);
+});
+$("grid").addEventListener("click", e => {
+  const b = e.target.closest("[data-group]"); if (!b) return;
+  const k = b.dataset.group, closing = state.open.has(k);
+  closing ? state.open.delete(k) : state.open.add(k);
+  render();
+  const nb = [...document.querySelectorAll("[data-group]")].find(x => x.dataset.group === k);
+  if (nb){ nb.focus({preventScroll:true}); if (closing) nb.closest(".card").scrollIntoView({block:"nearest"}); }
+});
 $("focusToggle").addEventListener("click", e => {
   const w = $("focusWrap"); const open = !w.classList.contains("open");
   w.classList.toggle("open", open); e.currentTarget.setAttribute("aria-expanded", String(open));
   e.currentTarget.lastElementChild.textContent = open ? "−" : "+";
 });
 function reset(){
-  Object.assign(state, {level:"all", q:"", amount:0, sort:"deadline", school:"all", hideLimited:false, shown:PAGE}); state.focus.clear();
+  Object.assign(state, {grade:"all", bg:"all", gpa:null, q:"", amount:0, sort:"deadline", school:"all", hideLimited:false, hideCitizen:false, shown:PAGE}); state.focus.clear(); state.open.clear();
   $("q").value = ""; $("amount").value = "0"; $("sort").value = "deadline"; $("school").value = "all"; $("hideLimited").checked = false;
-  document.querySelectorAll(".seg").forEach(seg => seg.querySelectorAll("button").forEach((x,i) => x.setAttribute("aria-pressed", String(i === 0))));
+  $("grade").value = "all"; $("bg").value = "all"; $("gpa").value = ""; $("gpa").setAttribute("aria-invalid", "false"); $("hideCitizen").checked = false;
   renderChips(); render();
 }
 $("reset").addEventListener("click", reset);
