@@ -1,7 +1,46 @@
 {
-  "generated_at": "2026-11-30T21:01:01.746234+00:00",
-  "count": 27,
+  "generated_at": "2026-12-09T22:16:51.833495+00:00",
+  "count": 69,
   "scholarships": [
+    {
+      "name": "Invest in Your Future in the Skilled Trades",
+      "sponsor": "Red Wing Shoe Company (in partnership with SkillsUSA)",
+      "amount": 2500,
+      "deadline": "2026-12-11",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Trades/CTE"
+      ],
+      "apply_url": "https://www.skillsusa.org/membership-resources/scholarships-financial-aid/",
+      "eligibility": "Current SkillsUSA members pursuing postsecondary education (trade school, community or technical college, apprenticeship, or certificate) in Construction, Manufacturing, Transportation, Distribution, or Logistics.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://www.skillsusa.org/membership-resources/scholarships-financial-aid/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "9-11",
+        "12"
+      ],
+      "summary_en": "SkillsUSA members who plan to study construction, manufacturing, transportation, distribution or logistics at a trade school, college, apprenticeship or certificate program can apply for $2,500. The deadline is December 11, 2026.",
+      "summary_es": "Si eres miembro de SkillsUSA y piensas estudiar construcción, manufactura, transporte, distribución o logística en una escuela técnica, un colegio, un aprendizaje o un certificado, puedes pedir $2,500. La fecha límite es el 11 de diciembre de 2026.",
+      "residency": "Nationwide",
+      "ai_members_only": "SkillsUSA",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
     {
       "name": "Jackie Robinson Foundation Scholarship",
       "sponsor": "Jackie Robinson Foundation",
@@ -28,17 +67,1509 @@
       "who": [],
       "school_area": {},
       "local": true,
-      "summary_en": "Students who are U.S. citizens, come from a low-income background, and plan to attend an accredited four-year college can apply. Check the foundation's website for details.",
-      "summary_es": "Estudiantes que son ciudadanos de Estados Unidos, vienen de un hogar de bajos recursos y planean asistir a una universidad de cuatro años acreditada pueden solicitar. Revisen la página de la fundación para más detalles.",
-      "requirements": [
-        "financial-need"
-      ],
-      "verified_on": "2026-10-26",
       "race_limited": false,
       "grades": [
         "12"
       ],
-      "citizenship": "us_citizen"
+      "citizenship": "us_citizen",
+      "summary_en": "High school seniors who are U.S. citizens with financial need, strong grades and community service can apply. You need a recommendation, transcript, test score, CSS Profile and three essays by January 14, 2027.",
+      "summary_es": "Pueden aplicar estudiantes de último año de preparatoria con ciudadanía estadounidense, necesidad económica, buen rendimiento y servicio comunitario. Necesitas una recomendación, tu transcripción, resultados de ACT o SAT, el perfil CSS y tres ensayos antes del 14 de enero de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript",
+        "financial-need",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "SWE Collegiate/Graduate Scholarship",
+      "sponsor": "Society of Women Engineers (SWE)",
+      "amount": null,
+      "deadline": "2027-02-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all",
+        "STEM"
+      ],
+      "apply_url": "https://swe.org/scholarships/",
+      "eligibility": "Open to undergraduates entering their sophomore, junior, or senior year and new or continuing graduate students pursuing engineering, engineering technology, or computer science degrees.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://swe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college",
+        "grad"
+      ],
+      "summary_en": "Undergraduates entering their second, third or fourth year and graduate students studying engineering, engineering technology or computer science can apply. Submit one application by February 1, 2027 to be considered for SWE scholarships.",
+      "summary_es": "Si estudias ingeniería, tecnología de ingeniería o ciencias de la computación, puedes aplicar. Es para universitarios que pasan a segundo, tercero o cuarto año, y para estudiantes de posgrado. Envía tu solicitud antes del 1 de febrero de 2027.",
+      "residency": "Nationwide",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Common Cents Scholarship",
+      "sponsor": "Communities Foundation of Texas",
+      "amount": 3000,
+      "deadline": "2027-02-13",
+      "awards": 2,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Dallas/Texas"
+      ],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Dallas ISD juniors or seniors who participated in the Common Cents philanthropy program in the application year.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [
+        "Dallas area"
+      ],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "summary_en": "Dallas ISD juniors and seniors who took part in the Common Cents program this year can apply for one of two $3,000 scholarships for college or trade school. Apply by February 13, 2027.",
+      "summary_es": "Si eres estudiante de tercer o cuarto año en una preparatoria de Dallas ISD y participaste en el programa Common Cents este año, puedes solicitar una de dos becas de $3,000 para la universidad o escuela técnica. La fecha límite es el 13 de febrero de 2027.",
+      "residency": "Dallas ISD",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Patricia and Gail Ishimoto Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors who are active JACL members can apply for this entering freshman award. Applications open in December 2026 and are due March 1, 2027. You need a personal statement, recommendation letter, transcript and headshot.",
+      "summary_es": "Esta beca es para estudiantes de último año de preparatoria que sean miembros activos de JACL y vayan a empezar la universidad. La solicitud abre en diciembre de 2026 y vence el 1 de marzo de 2027. Necesita carta personal, recomendación, calificaciones y foto.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Kenji Kasai Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors who are active JACL members can apply. Applications open in December 2026 and are due March 1, 2027. You need a personal statement, a recommendation letter, transcripts and a headshot.",
+      "summary_es": "Pueden aplicar los estudiantes de último año de preparatoria que sean miembros activos de JACL. La solicitud abre en diciembre de 2026 y vence el 1 de marzo de 2027. Necesita un ensayo personal, carta de recomendación, transcripciones y una foto.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League), Individual or Student/Youth member",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "CWO4 Mitsugi Murakami Kasai (Ret) Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors who are active JACL members can apply for this freshman award. Send one application with a personal statement, recommendation letter, transcripts, headshot and proof of membership by March 1, 2027.",
+      "summary_es": "Los estudiantes del último año de preparatoria que sean miembros activos de JACL pueden solicitar esta beca para primer año. Envíe una solicitud con su declaración personal, carta de recomendación, transcripciones, foto y comprobante de membresía antes del 1 de marzo de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Henry & Chiyo Kuwahara Memorial Scholarship (Entering Freshman)",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors who are active JACL members can apply for this freshman scholarship. Submit the full application with transcripts and recommendation letters, plus proof of membership, by March 1, 2027 (11:59 p.m. Hawaii time).",
+      "summary_es": "Es para estudiantes del último año de preparatoria que sean miembros activos de JACL. Envíe la solicitud completa con sus transcripciones, cartas de recomendación y comprobante de membresía a más tardar el 1 de marzo de 2027, a las 11:59 p.m. hora de Hawái.",
+      "requirements": [
+        "transcript",
+        "recommendation"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Sam & Florice Kuwahara Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors who are active JACL members can apply for this freshman award. Applications open in December 2026 and are due March 1, 2027. Send a complete packet with all supporting documents.",
+      "summary_es": "Es para estudiantes de último año de preparatoria que sean miembros activos de JACL. La solicitud abre en diciembre de 2026 y vence el 1 de marzo de 2027. Envíe el paquete completo con todos los documentos.",
+      "requirements": [
+        "recommendation",
+        "transcript"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Individual or Student/Youth member)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Mr. & Mrs. Takashi Moriuchi Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors who are active JACL members can apply for this freshman award. Applications open in December 2026 and are due March 1, 2027 with all supporting documents. Incomplete applications are not considered.",
+      "summary_es": "Esta beca es para estudiantes del último año de preparatoria que sean miembros activos de JACL. La solicitud abre en diciembre de 2026 y vence el 1 de marzo de 2027. Envíe todos los documentos, porque las solicitudes incompletas no se consideran.",
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League) Individual or Student/Youth member",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Hanayagi Rokumie Memorial Japanese Cultural Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who excels in a Japanese cultural activity such as dance, instruments, ikebana, tea ceremony, or martial arts.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "High school seniors entering college who excel in a Japanese cultural activity such as dance, taiko, ikebana, tea ceremony or martial arts can apply through JACL. Check the JACL site for the deadline and required documents.",
+      "summary_es": "Estudiantes que van a empezar la universidad y se destacan en una actividad cultural japonesa, como baile, taiko, ikebana, ceremonia del té o artes marciales, pueden aplicar con JACL. Revise el sitio de JACL para ver la fecha límite y los documentos.",
+      "residency": "Nationwide",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Deni & June Uejima Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "This JACL scholarship is for high school seniors starting college who are active JACL members. Check the JACL scholarships page for the amount, deadline and how to apply before you start.",
+      "summary_es": "Esta beca de JACL es para estudiantes de último año de preparatoria que van a empezar la universidad y son miembros activos de JACL. Revise la página de becas de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "ai_members_only": "JACL (Individual or Student/Youth member)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Paul and Katherine Ohtaki Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Entering freshman who is a high school senior and an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "This JACL scholarship is for high school seniors starting college who are active JACL members. Check the JACL site for the amount, deadline and how to apply before you start.",
+      "summary_es": "Esta beca de JACL es para estudiantes de último año de secundaria que van a comenzar la universidad y son miembros activos de JACL. Revisa el sitio de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "C.V.M. Scholarship Fund",
+      "sponsor": "Communities Foundation of Texas",
+      "amount": 10000,
+      "deadline": "2027-03-01",
+      "awards": 1,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Merit"
+      ],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Graduates of Mildred Independent School District with a 4.0 of 7.0 GPA and a minimum SAT of 1060 or ACT of 19.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [
+        "Mildred Independent School District"
+      ],
+      "area": [],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "9-11",
+        "12",
+        "college"
+      ],
+      "gpa_min": 4.0,
+      "summary_en": "Graduates of Mildred Independent School District can apply for up to $10,000 for college, community college or trade school. You need a 4.0 out of 7.0 GPA and an SAT of 1060 or ACT of 19. Apply by March 1, 2027.",
+      "summary_es": "Si te graduaste del distrito escolar independiente de Mildred, puedes pedir hasta $10,000 para la universidad, el colegio comunitario o una escuela técnica. Necesitas un promedio de 4.0 sobre 7.0 y un SAT de 1060 o ACT de 19. Aplica antes del 1 de marzo de 2027.",
+      "ai_school": "Mildred Independent School District",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "CREW in the Community Education Scholarship",
+      "sponsor": "CREW in the Community (Commercial Real Estate Women, Dallas Chapter)",
+      "amount": 5000,
+      "deadline": "2027-03-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Women",
+        "Dallas/Texas"
+      ],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Female students from North Texas counties pursuing a degree or credential in a qualified commercial real estate field.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [
+        "Dallas area"
+      ],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "9-11",
+        "12",
+        "grad"
+      ],
+      "summary_en": "Female students in the Dallas area can apply for up to $5,000 to study a commercial real estate field. Apply by March 1, 2027 with an essay and financial need information.",
+      "summary_es": "Estudiantes mujeres del área de Dallas pueden solicitar hasta $5,000 para estudiar un campo de bienes raíces comerciales. La fecha límite es el 1 de marzo de 2027. Hay que presentar un ensayo e información de necesidad económica.",
+      "requirements": [
+        "essay",
+        "financial-need"
+      ],
+      "residency": "North Texas (Dallas, Collin, Tarrant, Denton, Rockwall, Kaufman or Ellis counties)",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "SWE Emerging First Year Scholarship",
+      "sponsor": "Society of Women Engineers (SWE)",
+      "amount": null,
+      "deadline": "2027-03-31",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all",
+        "STEM"
+      ],
+      "apply_url": "https://swe.org/scholarships/",
+      "eligibility": "Open to students entering their first year of undergraduate study, including current high school seniors, pursuing engineering, engineering technology, or computer science degrees.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://swe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "Students starting their first year of college in engineering, engineering technology or computer science can apply, including high school seniors. The application opens February 8, 2027 and closes March 31, 2027.",
+      "summary_es": "Pueden aplicar estudiantes que empiezan su primer año de universidad en ingeniería, tecnología de ingeniería o ciencias de la computación, incluso los de último año de preparatoria. La solicitud abre el 8 de febrero de 2027 y cierra el 31 de marzo de 2027.",
+      "residency": "Nationwide",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "NFB Scholarship Program",
+      "sponsor": "National Federation of the Blind",
+      "amount": 10000,
+      "deadline": "2027-03-31",
+      "awards": 30,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Merit",
+        "Disability"
+      ],
+      "apply_url": "https://scholarships.nfb.org/",
+      "eligibility": "Open to blind scholars; selected on academic excellence, community service, and leadership.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://nfb.org/programs-services/scholarships-and-awards/scholarship-program",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college",
+        "grad"
+      ],
+      "summary_en": "Legally blind students in the U.S. who are 18 by July 2, 2027 and plan to study in a degree program can apply by March 31. You need the application, documents and an interview.",
+      "summary_es": "Pueden postularse estudiantes legalmente ciegos que vivan en EE. UU., tengan 18 años para el 2 de julio de 2027 y estudien en un programa de grado. La fecha límite es el 31 de marzo. Se necesitan documentos y una entrevista.",
+      "requirements": [
+        "interview",
+        "transcript",
+        "essay"
+      ],
+      "residency": "Nationwide",
+      "status": "open",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Bear Bison Scholarship Fund",
+      "sponsor": "Communities Foundation of Texas",
+      "amount": null,
+      "deadline": "2027-04-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Dallas/Texas"
+      ],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Graduating seniors of South Oak Cliff High School or Sunset High School in Dallas, TX, in good standing.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [
+        "South Oak Cliff High School or Sunset High School (Dallas, TX)"
+      ],
+      "area": [],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12"
+      ],
+      "summary_en": "Graduating seniors of South Oak Cliff or Sunset High School in Dallas can apply. You must be in good standing. Awards may cover tuition, books, fees and housing. Apply through the CFT portal by April 1, 2027.",
+      "summary_es": "Pueden aplicar los estudiantes que se gradúan de South Oak Cliff High School o Sunset High School en Dallas y tienen buen historial escolar. La beca puede cubrir matrícula, libros, cuotas y vivienda. Aplique en el portal de CFT antes del 1 de abril de 2027.",
+      "requirements": [
+        "financial-need"
+      ],
+      "residency": "Dallas, Texas",
+      "ai_school": "South Oak Cliff High School or Sunset High School (Dallas, TX)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Bridges College Scholarship Fund for Graduating High School Seniors and College Students",
+      "sponsor": "Communities Foundation of Texas",
+      "amount": 10000,
+      "deadline": "2027-04-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Dallas/Texas"
+      ],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Graduating seniors or past graduates of Bishop Lynch High School in Dallas, Texas.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [
+        "Bishop Lynch High School"
+      ],
+      "area": [],
+      "who": [],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "summary_en": "Graduating seniors and past graduates of Bishop Lynch High School in Dallas can apply for up to $10,000. You need two short essays, two recommendation letters and the financial need section. Apply by April 1, 2027.",
+      "summary_es": "Si te graduas o ya te graduaste de Bishop Lynch High School en Dallas, puedes pedir hasta $10,000. Necesitas dos ensayos cortos, dos cartas de recomendación y la sección de necesidad económica. La fecha límite es el 1 de abril de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "financial-need"
+      ],
+      "ai_school": "Bishop Lynch High School",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Coca-Cola Southwest Beverages LLC Scholarship",
+      "sponsor": "Communities Foundation of Texas",
+      "amount": 5000,
+      "deadline": "2027-04-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Dependents of full-time Coca-Cola Southwest Beverages LLC employees with a 2.5+ GPA, pursuing any degree or trade program.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Family connection"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "9-11",
+        "12",
+        "grad"
+      ],
+      "gpa_min": 2.5,
+      "summary_en": "Children and dependents of full-time Coca-Cola Southwest Beverages employees (1+ year) can apply for up to $5,000 for college, trade school or grad school. You need a 2.5 GPA and an essay. Apply by April 1, 2027.",
+      "summary_es": "Si tu mamá, papá o tutor trabaja tiempo completo en Coca-Cola Southwest Beverages desde hace al menos un año, puedes pedir hasta $5,000 para la universidad, escuela técnica o posgrado. Necesitas un promedio de 2.5 y un ensayo. La fecha límite es el 1 de abril de 2027.",
+      "requirements": [
+        "essay"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "Dependents of full-time Coca-Cola Southwest Beverages LLC employees (employed at least one year)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Kyutaro & Yasuo Abiko Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate with preference for students studying journalism or agriculture; must be an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "JACL offers this undergraduate scholarship, with preference for students studying journalism or agriculture. The record says applicants must be JACL members. Check the JACL site for the amount, deadline and how to apply.",
+      "summary_es": "JACL ofrece esta beca para estudiantes universitarios, con preferencia por quienes estudian periodismo o agricultura. El registro indica que hay que ser miembro de JACL. Revise el sitio de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Alice Yuriko Endo Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate with preference for Eastern District residents or students interested in public and social service; must be an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "Undergraduate students can apply. Preference goes to students living in the Eastern District or interested in public and social service. The record says applicants must be JACL members. Check the official page for the deadline and amount.",
+      "summary_es": "Pueden aplicar estudiantes universitarios. Se da preferencia a quienes viven en el Distrito Este o tienen interés en el servicio público y social. El registro indica que hay que ser miembro de JACL. Revisen la página oficial para ver la fecha límite y el monto.",
+      "residency": "Nationwide",
+      "ai_members_only": "JACL",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Daniel & Irene Iritani Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate who qualifies for financial aid; must be an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "Undergraduate students who qualify for financial aid may apply for this JACL scholarship. The record says applicants must be JACL members. Check the JACL site for the amount, deadline and how to apply.",
+      "summary_es": "Estudiantes universitarios que califiquen para ayuda financiera pueden solicitar esta beca de JACL. El registro indica que hay que ser miembro de JACL. Revise el sitio de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "requirements": [
+        "financial-need"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Kenji Kajiwara Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "Undergraduate students who are active JACL members may apply for this memorial scholarship. Check the JACL website for the amount, deadline and application steps before you start.",
+      "summary_es": "Este plan es para estudiantes universitarios que sean miembros activos de JACL. Antes de empezar, revisa el sitio web de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Saburo Kido Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "JACL offers this undergraduate award honoring a founder of the organization. The record says applicants must be active JACL members. Check the JACL scholarship page for the amount, deadline and how to apply.",
+      "summary_es": "JACL ofrece esta beca para estudiantes universitarios en honor a uno de los fundadores de la organización. Según el registro, hay que ser miembro activo de JACL. Revise la página de becas de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Henry & Chiyo Kuwahara Memorial Scholarship (Undergraduate)",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "Undergraduates who are active JACL members can apply for this memorial scholarship. Submit the full application with all supporting documents and a membership receipt by April 2, 2027. The award amount is not listed.",
+      "summary_es": "Este premio es para estudiantes universitarios que son miembros activos de JACL. Debe enviar la solicitud completa con todos los documentos y el recibo de membresía antes del 2 de abril de 2027. No se indica el monto.",
+      "requirements": [
+        "transcript",
+        "recommendation"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Shigeki \"Shake\" Ushio Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate or graduate student who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12",
+        "college",
+        "grad"
+      ],
+      "summary_en": "Undergraduate and graduate students who are active JACL Individual or Student/Youth members can apply. You must plan to attend college full-time in Fall 2027. Applications open in December 2026 and are due April 2, 2027.",
+      "summary_es": "Pueden aplicar estudiantes universitarios y de posgrado que sean miembros activos de JACL, ya sea individual o estudiantil. Deben planear estudiar tiempo completo en el otoño de 2027. La solicitud abre en diciembre de 2026 y vence el 2 de abril de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (National JACL Individual or Student/Youth membership)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Shigeru \"Shig\" Nakahira Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "summary_en": "Undergraduate students who are active JACL Individual or Student/Youth members can apply. You need a personal statement, recommendation letter, transcripts and a headshot. Applications are due April 2, 2027. Plan to attend college full-time in fall 2027.",
+      "summary_es": "Pueden aplicar estudiantes universitarios que sean miembros activos de JACL, individuales o estudiantes/jóvenes. Necesitas una carta personal, una carta de recomendación, tus calificaciones y una foto. La fecha límite es el 2 de abril de 2027. Debes estudiar tiempo completo en otoño de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (National JACL Individual or Student/Youth member)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Dr. Thomas T. Yatabe Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "This JACL scholarship honors Dr. Thomas Yatabe, the first elected National President of the JACL. The record says undergraduates who are active JACL members can apply. Check the JACL site for the amount and how to apply.",
+      "summary_es": "Esta beca de la JACL honra al Dr. Thomas Yatabe, el primer presidente nacional electo de la organización. Según el registro, pueden aplicar estudiantes universitarios que sean miembros activos de la JACL. Visite el sitio de la JACL para ver el monto y cómo aplicar.",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Michio & Namiko Suzuki Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Undergraduate or graduate student in social work who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college",
+        "grad"
+      ],
+      "summary_en": "Undergraduate and graduate students studying social work can apply for this JACL scholarship. Check the JACL scholarships page for the amount, deadline and membership rules before you apply.",
+      "summary_es": "Estudiantes de pregrado y posgrado en trabajo social pueden solicitar esta beca de la JACL. Antes de aplicar, revise la página de becas de la JACL para confirmar el monto, la fecha límite y si necesita ser miembro.",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Henry & Chiyo Kuwahara Memorial Scholarship (Graduate)",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student who is an active JACL Individual or Student/Youth member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Graduate students who are active JACL members can apply for this scholarship. Applications open in December 2026 and are due April 2, 2027. Send a complete application with all supporting documents and your membership receipt.",
+      "summary_es": "Esta beca es para estudiantes de posgrado que son miembros activos de JACL. La solicitud abre en diciembre de 2026 y vence el 2 de abril de 2027. Envíe todo completo, con sus documentos y el recibo de membresía.",
+      "requirements": [
+        "transcript",
+        "recommendation"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League), active Individual or Student/Youth member",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Railroad and Mine Workers Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "This award is for graduate students. It honors Japanese American railroad and mine workers. The record says applicants must be active JACL members. Check the JACL site for the deadline, amount and how to apply.",
+      "summary_es": "Esta beca es para estudiantes de posgrado y rinde homenaje a los trabajadores japoneses americanos del ferrocarril y las minas. Según el registro, hay que ser miembro activo de JACL. Revise el sitio de JACL para ver la fecha límite, el monto y cómo aplicar.",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Dr. Kiyoshi Sonoda Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student studying dentistry who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Graduate students studying dentistry can apply for this JACL scholarship in memory of Dr. Sonoda. The page text does not show the deadline or amount, so check the JACL site before you apply.",
+      "summary_es": "Estudiantes de posgrado que estudian odontología pueden solicitar esta beca de JACL en memoria del Dr. Sonoda. El texto de la página no muestra la fecha límite ni el monto, así que revise el sitio de JACL antes de solicitar.",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Chiyoko and Thomas Shimazaki Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student planning a career in the medical field who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Graduate students planning a career in the medical field can apply for this JACL scholarship. Check the JACL website for the amount, the deadline and any membership rules before you apply.",
+      "summary_es": "Esta beca de JACL es para estudiantes de posgrado que planean una carrera en el campo médico. Revise el sitio web de JACL para confirmar el monto, la fecha límite y si se necesita ser miembro antes de postularse.",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Dr. Newton K. Wesley (born Uyesugi) Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student pursuing eye care (optometry, medicine, or scientific research) who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Graduate students planning a career in eye care, such as optometry, medicine or vision research, can apply. The record says you must be an active JACL member. Check the JACL site for the amount and steps.",
+      "summary_es": "Pueden aplicar estudiantes de posgrado que quieran dedicarse al cuidado de la vista, como optometría, medicina o investigación. El registro indica que hay que ser miembro activo de JACL. Revise el sitio de JACL para ver el monto y los pasos.",
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Reverend H. John & Asako Yamashita Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student in education, social justice, or community service who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Graduate students interested in education, social justice or serving their community may apply. The record says you must be an active JACL member. Check the JACL scholarship page for the amount, deadline and how to apply.",
+      "summary_es": "Pueden aplicar estudiantes de posgrado interesados en la educación, la justicia social o el servicio a su comunidad. El registro indica que hay que ser miembro activo de JACL. Revise la página de becas de JACL para ver el monto, la fecha límite y cómo aplicar.",
+      "residency": "Nationwide",
+      "ai_members_only": "JACL (Japanese American Citizens League)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Minoru Yasui Memorial Scholarship",
+      "sponsor": "JACL National Scholarship Program",
+      "amount": null,
+      "deadline": "2027-04-02",
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all"
+      ],
+      "apply_url": "https://jacl.org/scholarships",
+      "eligibility": "Graduate student with a strong interest in human rights and civil rights (e.g., sociology, law, education) who is an active JACL member.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://jacl.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Graduate students with a strong interest in human rights and civil rights may be able to apply, such as in law, sociology or education. Check the JACL site for the deadline, amount and membership rules.",
+      "summary_es": "Estudiantes de posgrado con gran interés en los derechos humanos y civiles, por ejemplo en derecho, sociología o educación, podrían postularse. Revise el sitio de JACL para confirmar la fecha límite, el monto y si se requiere ser miembro.",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "AAF Dallas Foundation Scholarship Fund",
+      "sponsor": "AAF Dallas Foundation",
+      "amount": 2000,
+      "deadline": "2027-05-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "Open to all",
+        "Merit",
+        "Dallas/Texas"
+      ],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Sophomores, juniors, or master's students with a 3.0+ GPA studying advertising or marketing at a college in listed North Texas counties.",
+      "confidence": 0.9,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [
+        "Dallas area"
+      ],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "college",
+        "grad"
+      ],
+      "gpa_min": 3.0,
+      "summary_en": "College sophomores, juniors and master's students in advertising or marketing can apply for up to $2,000. You need a 3.0 GPA, a North Texas college, an essay and two recommendation letters. Apply by May 1, 2027.",
+      "summary_es": "Estudiantes universitarios de segundo o tercer año, o de maestría, que estudian publicidad o mercadotecnia pueden pedir hasta $2,000. Necesitas un promedio de 3.0, asistir a una universidad del norte de Texas, escribir un ensayo y presentar dos cartas de recomendación antes del 1 de mayo de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "financial-need"
+      ],
+      "residency": "North Texas (Collin, Cooke, Dallas, Denton, Ellis, Grayson, Hunt, Johnson, Kaufman, Rockwall and Tarrant Counties)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Dallas Athletic Club Brent Burkhart Memorial Scholarship Fund",
+      "sponsor": "Communities Foundation of Texas",
+      "amount": 15000,
+      "deadline": "2027-05-01",
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [],
+      "apply_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "eligibility": "Dallas Athletic Club employees and their children or dependents with a 2.5+ GPA, in good standing, employed at least 12 months.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Athletes",
+        "Family connection"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
+        "9-11",
+        "12"
+      ],
+      "gpa_min": 2.5,
+      "summary_en": "Dallas Athletic Club employees and their children, stepchildren or dependents can apply for up to $15,000 for school. You need a 2.5 GPA, a short essay and a recommendation letter. Apply by May 1, 2027.",
+      "summary_es": "Si usted trabaja en el Dallas Athletic Club, o es hijo, hijastro o dependiente de un empleado, puede pedir hasta $15,000 para estudiar. Necesita un promedio de 2.5, un ensayo corto y una carta de recomendación. La fecha límite es el 1 de mayo de 2027.",
+      "requirements": [
+        "essay",
+        "recommendation",
+        "transcript"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "Dallas Athletic Club (employee or immediate family of an employee)",
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Cameron Impact Scholarship",
@@ -54,7 +1585,7 @@
         "Merit"
       ],
       "apply_url": "https://www.bryancameroneducationfoundation.org/scholarship",
-      "eligibility": "High school Class of 2028 U.S. citizens with a minimum 3.7 unweighted GPA who show leadership, community service, and extracurricular excellence and plan to enroll full time at an accredited four-year U.S. college.",
+      "eligibility": "High school Class of 2028 with a minimum 3.7 unweighted GPA, U.S. citizenship, planned full-time enrollment at a four-year U.S. college, and demonstrated leadership and community service.",
       "confidence": 0.9,
       "looks_legit": true,
       "source_url": "https://www.bryancameroneducationfoundation.org/scholarship",
@@ -66,47 +1597,46 @@
       "who": [],
       "school_area": {},
       "local": true,
-      "summary_en": "High school seniors graduating in 2028 with a 3.7 unweighted GPA who are U.S. citizens can apply. Applications open February 1, 2027 and close May 1, 2027 or sooner. You need two recommendations and a transcript.",
-      "summary_es": "Pueden aplicar estudiantes que se gradúen de la preparatoria en 2028, con promedio de 3.7 sin ponderar y ciudadanía estadounidense. Se abre el 1 de febrero de 2027 y cierra el 1 de mayo de 2027 o antes. Necesita dos cartas de recomendación y su transcripción.",
+      "race_limited": false,
+      "grades": [
+        "9-11"
+      ],
+      "gpa_min": 3.7,
+      "citizenship": "us_citizen",
+      "summary_en": "High school seniors in the Class of 2028 with a 3.7 unweighted GPA and U.S. citizenship can apply for a full-tuition scholarship. Applications open February 1, 2027. You need two recommendation letters and a transcript.",
+      "summary_es": "Estudiantes de la clase de 2028 con promedio de 3.7 sin ponderar y ciudadanía estadounidense pueden pedir esta beca de matrícula completa. La solicitud abre el 1 de febrero de 2027. Necesitan dos cartas de recomendación y su transcripción de notas.",
       "requirements": [
         "recommendation",
         "transcript",
         "community-service"
       ],
-      "gpa_min": 3.7,
       "residency": "Nationwide",
-      "verified_on": "2026-10-26",
-      "race_limited": false,
-      "grades": [
-        "9-11"
-      ],
-      "citizenship": "us_citizen"
+      "status": "upcoming",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "Deloitte Foundation Scholarship",
-      "sponsor": "Deloitte Foundation via NSBE",
-      "amount": 17500,
+      "name": "Fund II Foundation UNCF STEM Scholars Program",
+      "sponsor": "UNCF (Fund II Foundation)",
+      "amount": null,
       "deadline": null,
-      "awards": 36,
+      "awards": null,
       "levels": [
         "Undergraduate"
       ],
       "tags": [
         "STEM",
-        "Black"
+        "Students of color"
       ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member, first- to third-year undergraduate in an listed STEM major, minimum 3.0 GPA, U.S. citizen or permanent resident; renewable for up to 4 semesters.",
-      "confidence": 0.9,
+      "apply_url": "https://uncf.org/STEMScholars",
+      "eligibility": null,
+      "confidence": 0.6,
       "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_url": "https://uncf.org/scholarships",
       "source_type": "Website",
       "trusted": true,
       "schools": [],
       "area": [],
-      "who": [
-        "Members only"
-      ],
+      "who": [],
       "high_school": false,
       "school_area": {},
       "local": true,
@@ -114,13 +1644,57 @@
       "grades": [
         "college"
       ],
-      "gpa_min": 3.0,
-      "citizenship": "citizen_or_resident"
+      "summary_en": "This UNCF program supported STEM undergraduate students, mainly African American students, starting in 2016. The page does not say if applications are open now. Check the UNCF website for current details before applying.",
+      "summary_es": "Este programa de UNCF apoyó a estudiantes universitarios de STEM, sobre todo afroamericanos, desde 2016. La página no dice si hay solicitudes abiertas ahora. Revisa el sitio de UNCF para ver los datos actuales antes de aplicar.",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "NSBE Jr. Golden Torch Scholarship",
-      "sponsor": "NSBE",
-      "amount": 1000,
+      "name": "Frederick Douglass Bicentennial Scholarship Program",
+      "sponsor": "UNCF",
+      "amount": null,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "Students of color"
+      ],
+      "apply_url": "https://uncf.org/frederickdouglass",
+      "eligibility": null,
+      "confidence": 0.6,
+      "looks_legit": true,
+      "source_url": "https://uncf.org/scholarships",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "college"
+      ],
+      "summary_en": "UNCF gives two $10,000 awards each year to full-time rising seniors at accredited four-year HBCUs. You need a 3.5 GPA, community service, unmet financial need and a FAFSA. The application link is posted when it opens.",
+      "summary_es": "UNCF da dos becas de $10,000 cada año a estudiantes que van a empezar su último año en una universidad HBCU de cuatro años. Necesitas un promedio de 3.5, servicio comunitario, necesidad económica y la FAFSA. El enlace se publica cuando abra.",
+      "requirements": [
+        "transcript",
+        "financial-need",
+        "community-service",
+        "fafsa"
+      ],
+      "gpa_min": 3.5,
+      "residency": "Nationwide",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "NSBE Jr. Graduating Senior Scholarship",
+      "sponsor": "National Society of Black Engineers (NSBE)",
+      "amount": 500,
       "deadline": null,
       "awards": null,
       "levels": [
@@ -131,8 +1705,8 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member high school senior with minimum 3.5 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
-      "confidence": 0.9,
+      "eligibility": "High school seniors who are paid NSBE members pursuing a STEM field with a minimum 3.0 GPA.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -145,55 +1719,21 @@
       ],
       "school_area": {},
       "local": true,
-      "summary_en": "High school seniors who are paid NSBE members with a 3.5 GPA or higher can apply for this $1000 award. Check the NSBE site for the deadline and how to apply.",
-      "summary_es": "Estudiantes del último año de preparatoria que sean miembros de NSBE con pago al día y tengan promedio de 3.5 o más pueden solicitar este premio de $1000. Revisa el sitio de NSBE para saber la fecha límite y cómo aplicar.",
-      "gpa_min": 3.5,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
       "race_limited": true,
       "grades": [
         "12"
       ],
-      "citizenship": "open"
-    },
-    {
-      "name": "Intel Scholarship",
-      "sponsor": "Intel via NSBE",
-      "amount": 5000,
-      "deadline": null,
-      "awards": 19,
-      "levels": [
-        "Undergraduate"
-      ],
-      "tags": [
-        "STEM",
-        "Black"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member in a listed STEM major, first- to third-year undergraduate, minimum 3.0 GPA.",
-      "confidence": 0.9,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "high_school": false,
-      "school_area": {},
-      "local": true,
-      "race_limited": true,
-      "grades": [
-        "college"
-      ],
-      "gpa_min": 3.0
+      "gpa_min": 3.0,
+      "summary_en": "High school seniors who are paid NSBE members and plan to study engineering or another STEM field can apply for $500. You need a 3.0 GPA. Check NSBE's site for the deadline.",
+      "summary_es": "Los estudiantes de último año de preparatoria que son miembros de NSBE con su cuota pagada y quieren estudiar ingeniería u otra carrera STEM pueden solicitar $500. Se necesita un promedio de 3.0. Revisa el sitio de NSBE para ver la fecha límite.",
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Honeywell Technologies Scholarship",
-      "sponsor": "Honeywell via NSBE",
+      "sponsor": "Honeywell",
       "amount": 5000,
       "deadline": null,
       "awards": 15,
@@ -205,8 +1745,8 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member in a listed technology or engineering major, second- to fourth-year undergraduate, minimum 3.0 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.9,
+      "eligibility": "Sophomore to senior U.S. citizens or permanent residents in a listed engineering, computing, or technology major with a minimum 3.0 GPA who are paid NSBE members.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -227,89 +1767,11 @@
       "citizenship": "citizen_or_resident"
     },
     {
-      "name": "Grad Student Conference Travel Grant",
-      "sponsor": "NSBE",
+      "name": "Leroy Callendar NSBE Jr. Scholarship",
+      "sponsor": "National Society of Black Engineers (NSBE)",
       "amount": 500,
       "deadline": null,
       "awards": null,
-      "levels": [
-        "Graduate"
-      ],
-      "tags": [
-        "STEM",
-        "Black"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member graduate student planning to attend the NSBE Annual Convention GSC mini conference, minimum 2.5 GPA.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "high_school": false,
-      "school_area": {},
-      "local": true,
-      "summary_en": "Graduate students who are paid NSBE members with at least a 2.5 GPA can apply for $500 to help them attend the NSBE Annual Convention graduate student mini conference. Check NSBE for dates.",
-      "summary_es": "Estudiantes de posgrado que son miembros de NSBE con membresía pagada y un promedio mínimo de 2.5 pueden pedir $500 para asistir a la miniconferencia de posgrado de la Convención Anual de NSBE. Revisen las fechas con NSBE.",
-      "gpa_min": 2.5,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
-      "race_limited": true,
-      "grades": [
-        "grad"
-      ]
-    },
-    {
-      "name": "Graduate Student Scholarship",
-      "sponsor": "NSBE",
-      "amount": 1000,
-      "deadline": null,
-      "awards": null,
-      "levels": [
-        "Graduate"
-      ],
-      "tags": [
-        "STEM",
-        "Black"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member graduate student in any NSBE-related major, minimum 2.5 GPA.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "high_school": false,
-      "school_area": {},
-      "local": true,
-      "summary_en": "Graduate students who are paid NSBE members with at least a 2.5 GPA can apply for $1000. Check the NSBE site for the deadline and how to apply.",
-      "summary_es": "Estudiantes de posgrado que sean miembros activos de NSBE y tengan un promedio de al menos 2.5 pueden solicitar $1000. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
-      "gpa_min": 2.5,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
-      "race_limited": true,
-      "grades": [
-        "grad"
-      ]
-    },
-    {
-      "name": "Chevron Scholarship",
-      "sponsor": "Chevron via NSBE",
-      "amount": 5000,
-      "deadline": null,
-      "awards": 18,
       "levels": [
         "Undergraduate"
       ],
@@ -318,8 +1780,8 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member high school senior or first- to third-year undergraduate in a listed STEM major in Regions 3, 5, or 6, minimum 3.0 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.9,
+      "eligibility": "High school seniors who are paid NSBE members pursuing a STEM field with a minimum 3.0 GPA.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -332,60 +1794,15 @@
       ],
       "school_area": {},
       "local": true,
-      "race_limited": true,
-      "grades": [
-        "12",
-        "college"
-      ],
-      "gpa_min": 3.0,
-      "citizenship": "citizen_or_resident"
-    },
-    {
-      "name": "NSBE Jr. Graduating Senior Scholarship",
-      "sponsor": "NSBE",
-      "amount": 500,
-      "deadline": null,
-      "awards": null,
-      "levels": [
-        "Undergraduate"
-      ],
-      "tags": [
-        "STEM",
-        "Black"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member high school senior with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "high_school": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "school_area": {},
-      "local": true,
-      "summary_en": "High school seniors who are paid NSBE members with at least a 3.0 GPA can apply for this $500 scholarship. Check the NSBE site for the deadline and how to apply.",
-      "summary_es": "Estudiantes de último año de preparatoria que sean miembros pagados de NSBE y tengan promedio de 3.0 o más pueden solicitar esta beca de $500. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
-      "requirements": [
-        "transcript"
-      ],
-      "gpa_min": 3.0,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
       "race_limited": true,
       "grades": [
         "12"
       ],
-      "citizenship": "open"
+      "gpa_min": 3.0
     },
     {
       "name": "NSBE CSP/CGP/Fellows Scholarship",
-      "sponsor": "NSBE",
+      "sponsor": "National Society of Black Engineers (NSBE)",
       "amount": 1500,
       "deadline": null,
       "awards": null,
@@ -398,7 +1815,7 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member undergraduate or graduate student in CSP, CGP, or Fellows programs, minimum 2.5 GPA; award is $1,000 to $1,500.",
+      "eligibility": "Undergraduate and graduate paid NSBE members in a STEM field with a minimum 2.5 GPA; award range is $1,000 to $1,500.",
       "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -412,35 +1829,77 @@
       "high_school": false,
       "school_area": {},
       "local": true,
-      "summary_en": "NSBE members from freshman year through graduate school with a 2.5 GPA or higher can apply for $1,000 to $1,500. You must be a paid NSBE member. Check the NSBE site for the deadline.",
-      "summary_es": "Estudiantes miembros de NSBE, desde el primer año hasta el posgrado, con promedio de 2.5 o más, pueden solicitar entre $1,000 y $1,500. Debes ser miembro activo de NSBE. Revisa el sitio de NSBE para ver la fecha límite.",
-      "gpa_min": 2.5,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
       "race_limited": true,
       "grades": [
         "college",
         "grad"
-      ]
+      ],
+      "gpa_min": 2.5,
+      "summary_en": "Paid NSBE members studying engineering or another STEM field can apply. You must be an undergraduate or graduate student with at least a 2.5 GPA. Awards are $1,000 to $1,500. Check the NSBE site for the deadline.",
+      "summary_es": "Pueden aplicar los miembros de NSBE con la cuota pagada que estudien ingeniería u otra carrera STEM, ya sea en pregrado o posgrado, con promedio mínimo de 2.5. Los premios son de $1,000 a $1,500. Revisa la fecha límite en el sitio de NSBE.",
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "NSBE Study Abroad Scholarship",
-      "sponsor": "NSBE",
+      "name": "NSBE Jr. Golden Torch Scholarship",
+      "sponsor": "National Society of Black Engineers (NSBE)",
       "amount": 1000,
       "deadline": null,
       "awards": null,
       "levels": [
-        "Undergraduate",
-        "Graduate"
+        "Undergraduate"
       ],
       "tags": [
         "STEM",
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member junior, senior, or graduate student studying abroad in a STEM program, minimum 3.0 GPA.",
-      "confidence": 0.85,
+      "eligibility": "High school seniors who are paid NSBE members pursuing a STEM field with a minimum 3.5 GPA.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "12"
+      ],
+      "gpa_min": 3.5,
+      "summary_en": "High school seniors with a 3.5 GPA or higher who are paid NSBE members and plan to study engineering or another STEM field can apply for $1000. Check the NSBE site for the deadline.",
+      "summary_es": "Estudiantes de último año de preparatoria con promedio de 3.5 o más, miembros pagados de NSBE y que planean estudiar ingeniería u otra carrera STEM pueden pedir $1000. Revisa el sitio de NSBE para ver la fecha límite.",
+      "requirements": [
+        "transcript"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Deloitte Foundation Scholarship",
+      "sponsor": "Deloitte Foundation",
+      "amount": 17500,
+      "deadline": null,
+      "awards": 36,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "Freshman to junior U.S. citizens or permanent residents in a listed computing, engineering, or technology major with a 3.0 GPA; renewable for up to 4 semesters, paid at $4,375 per semester.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -453,24 +1912,67 @@
       "high_school": false,
       "school_area": {},
       "local": true,
-      "summary_en": "Paid NSBE members who are juniors, seniors or graduate students with a 3.0 GPA can apply for $1000 to study abroad in a STEM program. Check NSBE for the deadline and how to apply.",
-      "summary_es": "Si eres miembro activo de NSBE, estás en tercer o cuarto año o en posgrado y tienes un promedio de 3.0, puedes pedir $1000 para estudiar en el extranjero en un programa STEM. Consulta con NSBE la fecha límite y cómo aplicar.",
+      "race_limited": false,
+      "grades": [
+        "college"
+      ],
       "gpa_min": 3.0,
+      "citizenship": "citizen_or_resident",
+      "summary_en": "Freshmen, sophomores and juniors who are U.S. citizens or permanent residents can apply. You need a 3.0 GPA, a computing or technology major and a paid NSBE membership. Check the NSBE site for the deadline.",
+      "summary_es": "Pueden aplicar estudiantes de primer a tercer año que sean ciudadanos o residentes permanentes de EE. UU. Necesitas un promedio de 3.0, una carrera de computación o tecnología y ser miembro pagado de NSBE. Revisa el sitio de NSBE para ver la fecha límite.",
       "residency": "Nationwide",
       "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "NSBE Study Abroad Scholarship",
+      "sponsor": "National Society of Black Engineers (NSBE)",
+      "amount": 1000,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "STEM",
+        "Black"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "Junior, senior, and graduate paid NSBE members with a 3.0 GPA studying abroad in a STEM program.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
       "race_limited": true,
       "grades": [
         "college",
         "grad"
-      ]
+      ],
+      "gpa_min": 3.0,
+      "summary_en": "Paid NSBE members who are juniors, seniors or graduate students with a 3.0 GPA can apply for $1000 to support a STEM study abroad program. Check the NSBE site for the deadline.",
+      "summary_es": "Si eres miembro activo de NSBE, estás en tercer o cuarto año o en posgrado y tienes un promedio de 3.0, puedes pedir $1000 para un programa de estudios STEM en el extranjero. Revisa el sitio de NSBE para ver la fecha límite.",
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "Cummins Inc. Scholarship",
-      "sponsor": "Cummins Inc. via NSBE",
-      "amount": 10000,
+      "name": "NSBE Academic Improvement Scholarship",
+      "sponsor": "National Society of Black Engineers (NSBE)",
+      "amount": 1000,
       "deadline": null,
-      "awards": 6,
+      "awards": null,
       "levels": [
         "Undergraduate"
       ],
@@ -479,8 +1981,85 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member sophomore or junior in a listed engineering or computer science major at a participating school in Regions 2 or 4, minimum 3.0 GPA.",
-      "confidence": 0.85,
+      "eligibility": "High school seniors and undergraduates who are paid NSBE members pursuing a STEM field with a minimum 2.0 GPA.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "gpa_min": 2.0
+    },
+    {
+      "name": "Chevron Scholarship",
+      "sponsor": "Chevron",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 18,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM",
+        "Black"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "High school seniors and freshman to junior U.S. citizens or permanent residents in listed engineering or computing majors with a 3.0 GPA, in NSBE Regions 3, 5, and 6.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "high_school": true,
+      "schools": [],
+      "area": [],
+      "who": [
+        "Members only"
+      ],
+      "school_area": {},
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "12",
+        "college"
+      ],
+      "gpa_min": 3.0,
+      "citizenship": "citizen_or_resident",
+      "summary_en": "NSBE members in Regions 3, 5 or 6 who are high school seniors or college freshmen to juniors in engineering or computing, with a 3.0 GPA, can apply for $5,000. Check NSBE for the deadline.",
+      "summary_es": "Estudiantes miembros de NSBE en las regiones 3, 5 o 6, que sean seniors de preparatoria o universitarios de primero a tercer año en ingeniería o computación, con promedio de 3.0, pueden pedir $5,000. Revisa la fecha límite en NSBE.",
+      "residency": "NSBE Regions 3, 5 and 6",
+      "ai_members_only": "NSBE (National Society of Black Engineers)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Intel Scholarship",
+      "sponsor": "Intel",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 19,
+      "levels": [
+        "Undergraduate"
+      ],
+      "tags": [
+        "STEM",
+        "Black"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "Freshman to junior students in a listed STEM major with a minimum 3.0 GPA who are paid NSBE members.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -497,11 +2076,20 @@
       "grades": [
         "college"
       ],
-      "gpa_min": 3.0
+      "gpa_min": 3.0,
+      "summary_en": "Freshman, sophomore and junior STEM majors with a 3.0 GPA who are paid NSBE members can apply for a $5,000 Intel award. Check the NSBE site for the deadline and how to apply.",
+      "summary_es": "Estudiantes de primero a tercer año en carreras STEM, con promedio de 3.0 y membresía pagada de NSBE, pueden pedir esta beca de $5,000 de Intel. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
+      "requirements": [
+        "transcript"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Cargill Scholarship",
-      "sponsor": "Cargill via NSBE",
+      "sponsor": "Cargill",
       "amount": 5000,
       "deadline": null,
       "awards": 15,
@@ -513,17 +2101,15 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member undergraduate in a listed engineering or computer science major in Regions 4 or 5, minimum 2.7 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.9,
+      "eligibility": "Freshman to senior U.S. citizens or permanent residents in a listed engineering or computing major with a 2.7 GPA, in NSBE Regions 4 and 5.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
       "trusted": true,
       "schools": [],
       "area": [],
-      "who": [
-        "Members only"
-      ],
+      "who": [],
       "high_school": false,
       "school_area": {},
       "local": true,
@@ -535,13 +2121,12 @@
       "citizenship": "citizen_or_resident"
     },
     {
-      "name": "Honeywell Aerospace Scholarship",
-      "sponsor": "Honeywell via NSBE",
-      "amount": 5000,
+      "name": "Grad Student Conference Travel Grant",
+      "sponsor": "National Society of Black Engineers (NSBE)",
+      "amount": 500,
       "deadline": null,
-      "awards": 13,
+      "awards": null,
       "levels": [
-        "Undergraduate",
         "Graduate"
       ],
       "tags": [
@@ -549,8 +2134,8 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member in a listed aerospace, engineering, or technology major, undergraduate or graduate student, minimum 3.0 GPA, U.S. citizen or permanent resident.",
-      "confidence": 0.9,
+      "eligibility": "Graduate students with a minimum 2.5 GPA who plan to attend the NSBE Annual Convention GSC mini conference.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
@@ -565,6 +2150,47 @@
       "local": true,
       "race_limited": true,
       "grades": [
+        "grad"
+      ],
+      "gpa_min": 2.5,
+      "summary_en": "Graduate students who are paid NSBE members with at least a 2.5 GPA and plans to attend the NSBE convention GSC mini conference can apply for a $500 travel grant. Check NSBE for the deadline.",
+      "summary_es": "Estudiantes de posgrado que sean miembros de NSBE con membresía pagada, tengan un promedio mínimo de 2.5 y planeen asistir a la mini conferencia GSC de la convención de NSBE pueden solicitar $500 para viaje. Consulte la fecha límite con NSBE.",
+      "requirements": [
+        "transcript"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Honeywell Aerospace Scholarship",
+      "sponsor": "Honeywell",
+      "amount": 5000,
+      "deadline": null,
+      "awards": 13,
+      "levels": [
+        "Undergraduate",
+        "Graduate"
+      ],
+      "tags": [
+        "STEM"
+      ],
+      "apply_url": "https://www.nsbe.org/scholarships/",
+      "eligibility": "Undergraduate and graduate U.S. citizens or permanent residents in a listed aerospace, engineering, or computing major with a 3.0 GPA.",
+      "confidence": 0.8,
+      "looks_legit": true,
+      "source_url": "https://www.nsbe.org/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [
         "college",
         "grad"
       ],
@@ -573,7 +2199,7 @@
     },
     {
       "name": "NSBE Fulfilling the Legacy Scholarship",
-      "sponsor": "NSBE",
+      "sponsor": "National Society of Black Engineers (NSBE)",
       "amount": 500,
       "deadline": null,
       "awards": null,
@@ -586,49 +2212,7 @@
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member high school senior, undergraduate, or graduate student with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
-      "confidence": 0.85,
-      "looks_legit": true,
-      "source_url": "https://www.nsbe.org/scholarships/",
-      "source_type": "Website",
-      "trusted": true,
-      "high_school": true,
-      "schools": [],
-      "area": [],
-      "who": [
-        "Members only"
-      ],
-      "school_area": {},
-      "local": true,
-      "summary_en": "NSBE members from high school seniors to graduate students with a 3.0 GPA can apply for this $500 award. You must be a paid NSBE member. Check NSBE for the deadline before applying.",
-      "summary_es": "Estudiantes miembros de NSBE, desde el último año de preparatoria hasta posgrado, con promedio de 3.0, pueden pedir este premio de $500. Debes ser miembro con la cuota pagada. Revisa la fecha límite en NSBE antes de aplicar.",
-      "gpa_min": 3.0,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
-      "race_limited": true,
-      "grades": [
-        "12",
-        "college",
-        "grad"
-      ],
-      "citizenship": "open"
-    },
-    {
-      "name": "NSBE Academic Improvement Scholarship",
-      "sponsor": "NSBE",
-      "amount": 1000,
-      "deadline": null,
-      "awards": null,
-      "levels": [
-        "Undergraduate"
-      ],
-      "tags": [
-        "STEM",
-        "Black"
-      ],
-      "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member high school senior or undergraduate with minimum 2.0 GPA who has shown academic improvement.",
+      "eligibility": "High school seniors, undergraduates, and graduate students who are paid NSBE members pursuing a STEM field with a 3.0 GPA.",
       "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
@@ -642,57 +2226,62 @@
       ],
       "school_area": {},
       "local": true,
-      "summary_en": "NSBE members who are high school seniors or college students (freshman to senior) with at least a 2.0 GPA can apply for $1,000. You must be a paid NSBE member. Check NSBE for the deadline.",
-      "summary_es": "Estudiantes de último año de preparatoria o de la universidad que sean miembros de NSBE y tengan al menos 2.0 de promedio pueden solicitar $1,000. Debe pagar la membresía de NSBE. Revise el plazo en el sitio de NSBE.",
-      "gpa_min": 2.0,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
       "race_limited": true,
       "grades": [
         "12",
-        "college"
-      ]
+        "college",
+        "grad"
+      ],
+      "gpa_min": 3.0,
+      "summary_en": "Paid NSBE members who are high school seniors, undergraduates or graduate students in a STEM field with a 3.0 GPA can apply for $500. Check NSBE's site for the deadline and how to apply.",
+      "summary_es": "Los miembros de NSBE con membresía pagada que sean estudiantes de último año de preparatoria, de pregrado o de posgrado en un campo STEM y tengan promedio de 3.0 pueden solicitar $500. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "Leroy Callendar NSBE Jr. Scholarship",
-      "sponsor": "NSBE",
-      "amount": 500,
+      "name": "Graduate Student Scholarship",
+      "sponsor": "National Society of Black Engineers (NSBE)",
+      "amount": 1000,
       "deadline": null,
       "awards": null,
       "levels": [
-        "Undergraduate"
+        "Graduate"
       ],
       "tags": [
         "STEM",
         "Black"
       ],
       "apply_url": "https://www.nsbe.org/scholarships/",
-      "eligibility": "NSBE member high school senior with minimum 3.0 GPA, open to U.S. citizens, permanent residents, and non-U.S. citizens.",
-      "confidence": 0.85,
+      "eligibility": "Graduate students who are paid NSBE members pursuing a STEM field with a minimum 2.5 GPA.",
+      "confidence": 0.8,
       "looks_legit": true,
       "source_url": "https://www.nsbe.org/scholarships/",
       "source_type": "Website",
       "trusted": true,
-      "high_school": true,
       "schools": [],
       "area": [],
       "who": [
         "Members only"
       ],
+      "high_school": false,
       "school_area": {},
       "local": true,
-      "summary_en": "High school seniors who are paid NSBE members with a 3.0 GPA or higher can apply for this $500 scholarship. Any NSBE major counts. Check the NSBE site for the deadline and how to apply.",
-      "summary_es": "Estudiantes de último año de preparatoria que sean miembros pagados de NSBE y tengan promedio de 3.0 o más pueden pedir esta beca de $500. Sirve cualquier carrera de NSBE. Revisa el sitio de NSBE para ver la fecha límite y cómo aplicar.",
-      "gpa_min": 3.0,
-      "residency": "Nationwide",
-      "ai_members_only": "NSBE (National Society of Black Engineers)",
-      "verified_on": "2026-10-26",
       "race_limited": true,
       "grades": [
-        "12"
+        "grad"
       ],
-      "citizenship": "open"
+      "gpa_min": 2.5,
+      "summary_en": "Graduate students who are paid NSBE members and study engineering or another STEM field can apply for $1,000. You need a 2.5 GPA or higher. Check the NSBE site for the deadline.",
+      "summary_es": "Estudiantes de posgrado que sean miembros activos de NSBE y estudien ingeniería u otra carrera STEM pueden pedir $1,000. Necesitas un promedio de 2.5 o más. Revisa el sitio de NSBE para saber la fecha límite.",
+      "requirements": [
+        "transcript"
+      ],
+      "residency": "Nationwide",
+      "ai_members_only": "National Society of Black Engineers (NSBE)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Haz La U Grants",
@@ -723,7 +2312,47 @@
       "grades": [
         "9-11",
         "12"
-      ]
+      ],
+      "summary_en": "High school students can be recognized in the Hispanic Heritage Foundation Youth Awards. Winners get a one-time grant for college or a community project. Check the foundation's site for how to apply and when.",
+      "summary_es": "Estudiantes de preparatoria pueden ser reconocidos en los Premios Juveniles de la Fundación Herencia Hispana. Los ganadores reciben una beca única para la universidad o un proyecto comunitario. Revisa el sitio de la fundación para saber cómo y cuándo aplicar.",
+      "residency": "Nationwide",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "MALDEF Law School Scholarship Program",
+      "sponsor": "Mexican American Legal Defense and Educational Fund (MALDEF)",
+      "amount": 10000,
+      "deadline": null,
+      "awards": null,
+      "levels": [
+        "Graduate"
+      ],
+      "tags": [
+        "Latino/Hispanic"
+      ],
+      "apply_url": "https://www.maldef.org/wp-content/uploads/2026/10/2027-MALDEF-Law-School-Scholarship-Application-10.23.26.pdf",
+      "eligibility": "Open to law students enrolled full time at an accredited U.S. law school, evaluated on achievement, background, financial need, and commitment to advancing Latino civil rights.",
+      "confidence": 0.85,
+      "looks_legit": true,
+      "source_url": "https://www.maldef.org/resources/scholarship-resources/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": true,
+      "grades": [
+        "grad"
+      ],
+      "summary_en": "Full-time law students who are committed to advancing Latino civil rights may apply for this MALDEF scholarship. Check the application PDF for the deadline and what to submit.",
+      "summary_es": "Estudiantes de derecho de tiempo completo que se comprometen con los derechos civiles de los latinos pueden solicitar esta beca de MALDEF. Revise el PDF de la solicitud para ver la fecha límite y qué enviar.",
+      "residency": "Nationwide",
+      "status": "unclear",
+      "verified_on": "2026-10-26"
     },
     {
       "name": "Chicana Latina Foundation Scholarship",
@@ -787,12 +2416,20 @@
       "grades": [
         "college",
         "grad"
-      ]
+      ],
+      "summary_en": "The Cobell Scholarship helps Native students in college and graduate school. Create a profile in the OASIS portal, fill out the eligibility form and apply to the scholarships you are matched with.",
+      "summary_es": "La Beca Cobell apoya a estudiantes nativos en la universidad y en estudios de posgrado. Crea un perfil en el portal OASIS, llena el formulario de elegibilidad y solicita las becas con las que te conecten.",
+      "requirements": [
+        "essay"
+      ],
+      "residency": "Nationwide",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Coca-Cola Community College Academic Team",
       "sponsor": "Phi Theta Kappa",
-      "amount": 1500,
+      "amount": 1300,
       "deadline": null,
       "awards": 150,
       "levels": [
@@ -821,7 +2458,21 @@
       "race_limited": false,
       "grades": [
         "college"
-      ]
+      ],
+      "summary_en": "Community college students with 36 or more credits and a 3.50 GPA can be nominated by their college for this award of up to $1,300. You must also be eligible for federal financial aid.",
+      "summary_es": "Es para estudiantes de community college con al menos 36 créditos y promedio de 3.50. Su universidad debe nominarlos para recibir hasta $1,300. También deben calificar para la ayuda financiera federal.",
+      "requirements": [
+        "recommendation",
+        "transcript"
+      ],
+      "gpa_min": 3.5,
+      "residency": "Nationwide",
+      "ai_members_only": "Phi Theta Kappa",
+      "original": {
+        "amount": 1500
+      },
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Coca-Cola Leaders of Promise",
@@ -854,13 +2505,51 @@
       "race_limited": false,
       "grades": [
         "college"
-      ]
+      ],
+      "summary_en": "Phi Theta Kappa members in an associate degree program can apply for up to $1,000. You need a 3.5 GPA and 12 to 36 completed credits by January 31. Check the PTK site for the deadline.",
+      "summary_es": "Los miembros de Phi Theta Kappa que estudian un título asociado pueden solicitar hasta $1,000. Necesitas un promedio de 3.5 y entre 12 y 36 créditos completados antes del 31 de enero. Revisa el sitio de PTK para ver la fecha límite.",
+      "requirements": [
+        "transcript"
+      ],
+      "gpa_min": 3.5,
+      "residency": "Nationwide",
+      "ai_members_only": "Phi Theta Kappa",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Horatio Alger Scholarship Programs",
+      "sponsor": "Horatio Alger Association",
+      "amount": null,
+      "deadline": null,
+      "awards": 1202,
+      "levels": [],
+      "tags": [],
+      "apply_url": "https://scholars.horatioalger.org/about-our-scholarship-programs/",
+      "eligibility": "Supports young people who are overcoming significant challenges and are committed to pursuing higher education.",
+      "confidence": 0.5,
+      "looks_legit": true,
+      "source_url": "https://scholars.horatioalger.org/about-our-scholarship-programs/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [],
+      "summary_en": "The Horatio Alger Association helps students who have overcome big challenges and want to go to college. Check the program's site for the specific scholarship, its deadline and what you need to apply.",
+      "summary_es": "La Asociación Horatio Alger apoya a estudiantes que han superado grandes dificultades y quieren estudiar en la universidad. Visite el sitio del programa para ver cada beca, su fecha límite y lo que necesita para aplicar.",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "DAR Scholarship Committee National Scholarships",
       "sponsor": "National Society Daughters of the American Revolution (DAR)",
       "amount": null,
-      "deadline": null,
+      "deadline": "2027-01-31",
       "awards": null,
       "levels": [
         "Undergraduate"
@@ -878,7 +2567,7 @@
       "schools": [],
       "area": [],
       "who": [],
-      "high_school": false,
+      "high_school": true,
       "school_area": {},
       "local": true,
       "race_limited": false,
@@ -886,25 +2575,41 @@
         "12",
         "college"
       ],
-      "citizenship": "us_citizen"
+      "citizenship": "us_citizen",
+      "summary_en": "U.S. citizens who are high school seniors, college students or graduate students can apply for DAR scholarships. Send a personal statement, transcript, citizenship proof and two to four recommendation letters by January 31, 2027.",
+      "summary_es": "Estudiantes de secundaria, universidad o posgrado con ciudadanía de EE. UU. pueden solicitar las becas DAR. Envíe una declaración personal, su expediente académico, prueba de ciudadanía y de dos a cuatro cartas de recomendación antes del 31 de enero de 2027.",
+      "requirements": [
+        "essay",
+        "transcript",
+        "recommendation",
+        "community-service"
+      ],
+      "residency": "Nationwide",
+      "original": {
+        "deadline": null
+      },
+      "status": "open",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "Scholarships for Military Children Program",
-      "sponsor": "Fisher House Foundation (funded by contributions; commissaries operated by the Defense Commissary Agency)",
-      "amount": 2000,
+      "name": "Tillman Scholarship",
+      "sponsor": "Pat Tillman Foundation",
+      "amount": null,
       "deadline": null,
       "awards": null,
       "levels": [
-        "Undergraduate"
+        "Undergraduate",
+        "Graduate"
       ],
       "tags": [
-        "Veterans/Military"
+        "Veterans/Military",
+        "Merit"
       ],
-      "apply_url": "http://www.militaryscholar.org/",
-      "eligibility": "Children of military families tied to a commissary, with a goal of at least one $2,000 scholarship per commissary location.",
-      "confidence": 0.85,
+      "apply_url": "https://pattillmanfoundation.org/apply-to-be-a-scholar/",
+      "eligibility": "Open to U.S. military service members, veterans, and military spouses (including surviving spouses) who plan to enroll full-time in a bachelor's, master's, or professional degree at an accredited U.S. institution.",
+      "confidence": 0.9,
       "looks_legit": true,
-      "source_url": "https://www.fisherhouse.org/programs/scholarships/",
+      "source_url": "https://pattillmanfoundation.org/apply-to-be-a-scholar/",
       "source_type": "Website",
       "trusted": true,
       "schools": [],
@@ -915,8 +2620,20 @@
       "local": true,
       "race_limited": false,
       "grades": [
-        "college"
-      ]
+        "12",
+        "college",
+        "grad"
+      ],
+      "summary_en": "Military service members, veterans and military spouses, including surviving spouses, can apply if they plan to study full-time for a bachelor's, master's or professional degree. You need a resume, two essays, a short video, one recommendation and proof of service.",
+      "summary_es": "Pueden aplicar militares en servicio, veteranos y cónyuges de militares, incluidos los cónyuges sobrevivientes, que planeen estudiar de tiempo completo una licenciatura, maestría o carrera profesional. Se necesita un currículum, dos ensayos, un video corto, una recomendación y prueba del servicio militar.",
+      "requirements": [
+        "essay",
+        "video",
+        "recommendation"
+      ],
+      "residency": "Nationwide",
+      "status": "open",
+      "verified_on": "2026-12-09"
     },
     {
       "name": "Heroes' Legacy Scholarships",
@@ -932,7 +2649,7 @@
       ],
       "apply_url": "https://www.fisherhouse.org/programs/scholarships/",
       "eligibility": "Children of service members who died or became disabled while serving, attending college.",
-      "confidence": 0.8,
+      "confidence": 0.7,
       "looks_legit": true,
       "source_url": "https://www.fisherhouse.org/programs/scholarships/",
       "source_type": "Website",
@@ -946,21 +2663,28 @@
       "race_limited": false,
       "grades": [
         "college"
-      ]
+      ],
+      "summary_en": "Children of service members who died or became disabled while serving may apply for this college scholarship from Fisher House Foundation. Check the Fisher House page for the current deadline and award amount before applying.",
+      "summary_es": "Este apoyo para la universidad es para hijos de militares que murieron o quedaron con una discapacidad durante su servicio. Antes de aplicar, revisen en la página de Fisher House la fecha límite y el monto actuales.",
+      "residency": "Nationwide",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     },
     {
-      "name": "Joanne Holbrook Patton Military Spouse Scholarship Program",
-      "sponsor": "National Military Family Association, in partnership with Fisher House Foundation",
-      "amount": null,
+      "name": "Scholarships for Military Children",
+      "sponsor": "Fisher House Foundation and Defense Commissary Agency (DeCA)",
+      "amount": 2000,
       "deadline": null,
       "awards": null,
-      "levels": [],
+      "levels": [
+        "Undergraduate"
+      ],
       "tags": [
         "Veterans/Military"
       ],
-      "apply_url": "https://www.militaryfamily.org/programs/spouses-scholarships/",
-      "eligibility": "Military spouses seeking education funding.",
-      "confidence": 0.8,
+      "apply_url": "http://www.militaryscholar.org/",
+      "eligibility": "Children of military families who meet the program's eligibility criteria; a minimum of one $2,000 scholarship is awarded at each commissary.",
+      "confidence": 0.7,
       "looks_legit": true,
       "source_url": "https://www.fisherhouse.org/programs/scholarships/",
       "source_type": "Website",
@@ -972,7 +2696,46 @@
       "school_area": {},
       "local": true,
       "race_limited": false,
-      "grades": []
+      "grades": [
+        "college"
+      ],
+      "summary_en": "Children of military families can apply for at least one $2,000 scholarship given at each commissary. Check the program website for the exact eligibility rules and the application deadline before you apply.",
+      "summary_es": "Los hijos de familias militares pueden solicitar una beca de al menos $2,000 que se otorga en cada comisariato. Revise el sitio web del programa para conocer los requisitos exactos y la fecha límite antes de aplicar.",
+      "ai_members_only": "Military families (child of a service member, retiree or other eligible military parent; commissary access)",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
+    },
+    {
+      "name": "Joanne Holbrook Patton Military Spouse Scholarship Program",
+      "sponsor": "National Military Family Association with Fisher House Foundation",
+      "amount": null,
+      "deadline": null,
+      "awards": null,
+      "levels": [],
+      "tags": [
+        "Veterans/Military",
+        "Women"
+      ],
+      "apply_url": "https://www.militaryfamily.org/programs/spouses-scholarships/",
+      "eligibility": "Military spouses seeking education; full criteria are on the sponsor's page.",
+      "confidence": 0.6,
+      "looks_legit": true,
+      "source_url": "https://www.fisherhouse.org/programs/scholarships/",
+      "source_type": "Website",
+      "trusted": true,
+      "schools": [],
+      "area": [],
+      "who": [],
+      "high_school": false,
+      "school_area": {},
+      "local": true,
+      "race_limited": false,
+      "grades": [],
+      "summary_en": "Military spouses can apply for this NMFA scholarship to help pay for degrees, licenses, certifications and other career costs. Check the sponsor's page for the deadline, amount and how to apply.",
+      "summary_es": "Este programa ayuda a los cónyuges de militares a pagar estudios, licencias, certificaciones y otros gastos de su carrera. Revisa la página del patrocinador para ver la fecha límite, el monto y cómo aplicar.",
+      "residency": "Nationwide",
+      "status": "unclear",
+      "verified_on": "2026-12-09"
     }
   ]
 }
